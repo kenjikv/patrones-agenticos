@@ -64,5 +64,5 @@ def cargar_config(carpeta_proyecto: str | Path | None = None) -> Config:
         modelo=valores.get("MODELO", MODELO_POR_DEFECTO),
         modelo_rapido=valores.get("MODELO_RAPIDO", MODELO_RAPIDO_POR_DEFECTO),
         esfuerzo=valores.get("ESFUERZO", ESFUERZO_POR_DEFECTO),
-        usar_fallback=valores.get("USAR_FALLBACK", "1") not in ("0", "false", "no"),
+        usar_fallback=valores.get("USAR_FALLBACK", "1").strip().lower() not in ("0", "false", "no"),
     )

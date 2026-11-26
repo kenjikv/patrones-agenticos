@@ -110,7 +110,8 @@ class ClienteLLM:
 
     def _revisar(self, modelo: str, respuesta: Any) -> Any:
         """Registra el uso y convierte un rechazo en una excepción clara."""
-        self.uso.registrar(modelo, respuesta.usage)
+        # Si respondió el modelo de respaldo, el costo se anota a su nombre.
+        self.uso.registrar(getattr(respuesta, "model", None) or modelo, respuesta.usage)
         if respuesta.stop_reason == "refusal":
             detalle = getattr(respuesta, "stop_details", None)
             categoria = getattr(detalle, "category", None) or "sin categoría"

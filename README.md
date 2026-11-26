@@ -62,7 +62,7 @@ python -m pytest
 ## Estructura
 
 ```
-comun/                    piezas compartidas (no son un framework: son 5 archivos cortos)
+comun/                    piezas compartidas (no son un framework: son cinco archivos cortos)
   config.py               lee la llave y los modelos desde .env
   cliente.py              ClienteLLM: una sola forma de llamar a Claude
   herramientas.py         Herramienta y RegistroHerramientas

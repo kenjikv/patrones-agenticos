@@ -66,7 +66,7 @@ class FuenteIncidente:
         return "\n".join(lineas)
 
     def buscar_logs(self, servicio: str, texto: str = "", limite: int = 20) -> str:
-        """Líneas de log de un servicio que contienen `texto` (las más recientes primero)."""
+        """Líneas de log de un servicio que contienen `texto` (las últimas, en orden cronológico)."""
         self._validar_servicio(servicio)
         coincidencias = [linea for linea in self.logs.get(servicio, []) if texto.lower() in linea.lower()]
         if not coincidencias:
