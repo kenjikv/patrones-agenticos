@@ -1,0 +1,47 @@
+[
+  {
+    "id_cliente": "C-1042",
+    "mes": "2026-09",
+    "estado": "pagada",
+    "cargos": [
+      {"concepto": "Servicio Fibra 100 (septiembre)", "monto": 250},
+      {"concepto": "Alquiler de router wifi", "monto": 20}
+    ]
+  },
+  {
+    "id_cliente": "C-1042",
+    "mes": "2026-10",
+    "estado": "pagada",
+    "cargos": [
+      {"concepto": "Servicio Fibra 100 (octubre)", "monto": 250},
+      {"concepto": "Alquiler de router wifi", "monto": 20}
+    ]
+  },
+  {
+    "id_cliente": "C-1042",
+    "mes": "2026-11",
+    "estado": "pendiente",
+    "cargos": [
+      {"concepto": "Servicio Fibra 100 (noviembre)", "monto": 250},
+      {"concepto": "Servicio Fibra 100 (noviembre)", "monto": 250},
+      {"concepto": "Alquiler de router wifi", "monto": 20}
+    ]
+  },
+  {
+    "id_cliente": "C-2077",
+    "mes": "2026-11",
+    "estado": "pagada",
+    "cargos": [
+      {"concepto": "Servicio Fibra 300 (noviembre)", "monto": 390}
+    ]
+  },
+  {
+    "id_cliente": "C-3310",
+    "mes": "2026-11",
+    "estado": "vencida",
+    "cargos": [
+      {"concepto": "Servicio Fibra 50 (noviembre)", "monto": 180},
+      {"concepto": "Recargo por pago atrasado", "monto": 15}
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+2026-11-26 13:45:53 WARN  404 GET /wp-login.php ip=185.220.101.64 agente=bot-rastreador
+2026-11-26 13:46:39 INFO  200 GET /productos?pagina=7 151 ms
+2026-11-26 13:48:44 WARN  404 GET /wp-login.php ip=185.220.101.49 agente=bot-rastreador
+2026-11-26 13:51:28 WARN  404 GET /promo-cyber-2025 ip=185.220.101.58 agente=bot-rastreador
+2026-11-26 13:53:15 INFO  200 GET /productos?pagina=6 105 ms
+2026-11-26 13:54:34 WARN  404 GET /.env ip=185.220.101.84 agente=bot-rastreador
+2026-11-26 13:57:03 WARN  404 GET /.env ip=185.220.101.52 agente=bot-rastreador
+2026-11-26 14:00:12 WARN  404 GET /.env ip=185.220.101.17 agente=bot-rastreador
+2026-11-26 14:00:54 INFO  200 GET /productos?pagina=8 103 ms
+2026-11-26 14:03:41 WARN  404 GET /promo-cyber-2025 ip=185.220.101.83 agente=bot-rastreador
+2026-11-26 14:06:03 WARN  404 GET /wp-login.php ip=185.220.101.44 agente=bot-rastreador
+2026-11-26 14:07:15 INFO  200 GET /productos?pagina=3 224 ms
+2026-11-26 14:09:04 WARN  404 GET /promo-cyber-2025 ip=185.220.101.72 agente=bot-rastreador
+2026-11-26 14:12:37 WARN  404 GET /promo-cyber-2025 ip=185.220.101.29 agente=bot-rastreador
+2026-11-26 14:14:52 INFO  200 GET /productos?pagina=4 164 ms
+2026-11-26 14:15:50 WARN  404 GET /promo-cyber-2025 ip=185.220.101.78 agente=bot-rastreador
+2026-11-26 14:18:17 WARN  404 GET /wp-login.php ip=185.220.101.20 agente=bot-rastreador
+2026-11-26 14:21:34 WARN  404 GET /promo-cyber-2025 ip=185.220.101.34 agente=bot-rastreador
+2026-11-26 14:21:51 INFO  200 GET /productos?pagina=3 108 ms
+2026-11-26 14:22:42 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10002 ms
+2026-11-26 14:24:00 WARN  404 GET /promo-cyber-2025 ip=185.220.101.47 agente=bot-rastreador
+2026-11-26 14:24:50 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10016 ms
+2026-11-26 14:26:37 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10021 ms
+2026-11-26 14:27:11 WARN  404 GET /wp-login.php ip=185.220.101.35 agente=bot-rastreador
+2026-11-26 14:28:03 INFO  200 GET /productos?pagina=3 187 ms
+2026-11-26 14:28:33 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10008 ms
+2026-11-26 14:30:30 WARN  404 GET /wp-login.php ip=185.220.101.59 agente=bot-rastreador
+2026-11-26 14:30:49 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10024 ms
+2026-11-26 14:31:12 WARN  alerta: 404 por encima del umbral (312/min), origen mayoritario 185.220.101.0/24
+2026-11-26 14:32:32 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10038 ms
+2026-11-26 14:33:28 WARN  404 GET /wp-login.php ip=185.220.101.66 agente=bot-rastreador
+2026-11-26 14:34:14 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10040 ms
+2026-11-26 14:35:02 INFO  200 GET /productos?pagina=9 157 ms
+2026-11-26 14:36:03 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10031 ms
+2026-11-26 14:36:41 WARN  404 GET /old/catalogo.html ip=185.220.101.5 agente=bot-rastreador
+2026-11-26 14:38:54 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10026 ms
+2026-11-26 14:39:43 WARN  404 GET /old/catalogo.html ip=185.220.101.15 agente=bot-rastreador
+2026-11-26 14:40:31 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10029 ms
+2026-11-26 14:42:08 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10018 ms
+2026-11-26 14:42:20 INFO  200 GET /productos?pagina=3 96 ms
+2026-11-26 14:42:57 WARN  404 GET /wp-login.php ip=185.220.101.12 agente=bot-rastreador
+2026-11-26 14:44:39 ERROR 504 POST /checkout/pagar upstream=carrito-api tiempo=10038 ms

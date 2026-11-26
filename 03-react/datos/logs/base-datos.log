@@ -1,0 +1,21 @@
+2026-11-26 13:45:58 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 13:50:23 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 13:55:05 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 14:00:27 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 14:05:54 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 14:10:06 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 14:15:15 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 14:16:25 LOG   duración: 1817 ms sentencia: UPDATE stock SET cantidad=... usuario=inventario_batch
+2026-11-26 14:20:06 LOG   desconexión: 36 sesiones cerradas usuario=pagos_app
+2026-11-26 14:20:27 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 14:20:44 LOG   conexión autorizada usuario=pagos_app base=tienda (x2)
+2026-11-26 14:20:47 LOG   duración: 1847 ms sentencia: UPDATE stock SET cantidad=... usuario=inventario_batch
+2026-11-26 14:21:03 LOG   conexión autorizada usuario=pagos_app base=tienda (x3)
+2026-11-26 14:25:37 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 14:26:14 LOG   duración: 1841 ms sentencia: UPDATE stock SET cantidad=... usuario=inventario_batch
+2026-11-26 14:30:25 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 14:33:20 LOG   autovacuum: tabla public.pedidos, 1820 tuplas eliminadas
+2026-11-26 14:34:49 LOG   duración: 1672 ms sentencia: UPDATE stock SET cantidad=... usuario=inventario_batch
+2026-11-26 14:35:33 LOG   checkpoint completado: 1243 buffers escritos (0.9%)
+2026-11-26 14:40:00 LOG   estadística: conexiones activas=39 de max_connections=200
+2026-11-26 14:40:05 LOG   checkpoint completado: 1243 buffers escritos (0.9%)

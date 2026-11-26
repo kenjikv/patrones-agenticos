@@ -1,0 +1,7 @@
+[
+  {"nombre": "web", "descripcion": "Sitio público y checkout (Next.js). tasa_error cuenta solo respuestas 5xx.", "depende_de": ["carrito-api", "inventario-api"]},
+  {"nombre": "carrito-api", "descripcion": "Carrito y confirmación del pedido; llama a pagos-api para cobrar.", "depende_de": ["pagos-api", "base-datos"]},
+  {"nombre": "pagos-api", "descripcion": "Cobros con el proveedor PayAndes; guarda cada cobro en base-datos.", "depende_de": ["base-datos"]},
+  {"nombre": "inventario-api", "descripcion": "Stock y catálogo; corre tareas programadas por lotes.", "depende_de": ["base-datos"]},
+  {"nombre": "base-datos", "descripcion": "PostgreSQL 16 compartido (max_connections=200). latencia = p95 de consultas; conexiones = total abiertas.", "depende_de": []}
+]

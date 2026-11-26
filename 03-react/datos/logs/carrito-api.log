@@ -1,0 +1,31 @@
+2026-11-26 13:48:35 INFO  PUT /carrito/52622/items 200 68 ms
+2026-11-26 13:48:38 INFO  POST /carrito/confirmar 200 pagos-api=375 ms
+2026-11-26 13:50:04 INFO  iniciando carrito-api v3.4.0
+2026-11-26 13:50:09 INFO  listo en 4.8 s, pool BD maximo=25
+2026-11-26 13:54:18 INFO  PUT /carrito/69469/items 200 84 ms
+2026-11-26 13:57:38 INFO  POST /carrito/confirmar 200 pagos-api=350 ms
+2026-11-26 14:00:06 INFO  PUT /carrito/24996/items 200 90 ms
+2026-11-26 14:06:28 INFO  POST /carrito/confirmar 200 pagos-api=298 ms
+2026-11-26 14:06:46 INFO  PUT /carrito/38183/items 200 75 ms
+2026-11-26 14:12:26 INFO  PUT /carrito/54424/items 200 78 ms
+2026-11-26 14:15:25 INFO  POST /carrito/confirmar 200 pagos-api=346 ms
+2026-11-26 14:18:46 INFO  PUT /carrito/22463/items 200 60 ms
+2026-11-26 14:23:27 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:24:20 INFO  PUT /carrito/97177/items 200 52 ms
+2026-11-26 14:25:09 WARN  reintento 1/1 contra pagos-api /v1/cobros
+2026-11-26 14:25:23 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:27:43 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:29:59 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:30:30 INFO  PUT /carrito/18799/items 200 31 ms
+2026-11-26 14:30:53 WARN  reintento 1/1 contra pagos-api /v1/cobros
+2026-11-26 14:31:05 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:33:05 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:35:06 WARN  reintento 1/1 contra pagos-api /v1/cobros
+2026-11-26 14:35:27 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:36:47 INFO  PUT /carrito/58843/items 200 36 ms
+2026-11-26 14:37:35 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:39:03 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:40:37 WARN  reintento 1/1 contra pagos-api /v1/cobros
+2026-11-26 14:41:35 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms
+2026-11-26 14:42:35 INFO  PUT /carrito/53207/items 200 35 ms
+2026-11-26 14:43:26 ERROR POST /carrito/confirmar 504: pagos-api no respondió en 5000 ms

@@ -1,0 +1,18 @@
+[
+  {"mensaje": "Este mes me cobraron dos veces el servicio", "esperada": "facturacion"},
+  {"mensaje": "Desde ayer el internet se corta cada 10 minutos", "esperada": "soporte"},
+  {"mensaje": "¿Cuánto me costaría subir al plan de 300 megas?", "esperada": "ventas"},
+  {"mensaje": "¿Hasta qué hora atienden los sábados?", "esperada": "general"},
+  {"mensaje": "Tengo un problema", "esperada": "general", "dificil": "no dice de qué trata"},
+  {"mensaje": "No me llegó la factura de octubre", "esperada": "facturacion"},
+  {"mensaje": "El módem tiene una luz roja parpadeando desde que se cortó la luz", "esperada": "soporte"},
+  {"mensaje": "¿El plan de 600 megas incluye router nuevo?", "esperada": "ventas"},
+  {"mensaje": "Hola, buenas tardes", "esperada": "general"},
+  {"mensaje": "Me cobraron la visita del técnico pero el técnico nunca vino", "esperada": "facturacion", "dificil": "habla de un técnico, pero el problema es un cobro"},
+  {"mensaje": "Quiero un plan más barato porque la factura me sale muy cara", "esperada": "ventas", "dificil": "menciona la factura, pero pide cambiar de plan"},
+  {"mensaje": "Desde que subí de plan el wifi anda más lento que antes", "esperada": "soporte", "dificil": "menciona el plan, pero es una falla de velocidad"},
+  {"mensaje": "Pagué ayer y igual me cortaron el internet por deuda", "esperada": "facturacion", "dificil": "parece un corte técnico, pero es un pago no registrado"},
+  {"mensaje": "¿Por qué este mes me subió el precio si no cambié nada?", "esperada": "facturacion", "dificil": "habla de precio, pero de su factura y no de la oferta"},
+  {"mensaje": "Ayuda por favor, urgente", "esperada": "general", "dificil": "no dice de qué trata"},
+  {"mensaje": "¿Tienen oficinas en el barrio Centro?", "esperada": "general"}
+]

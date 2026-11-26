@@ -1,0 +1,41 @@
+[
+  {
+    "id": "C-1042",
+    "nombre": "Lucía Ferrer (cliente ficticia)",
+    "plan": "Fibra 100",
+    "direccion": "Calle Los Álamos 123, barrio Norte",
+    "zona": "Norte",
+    "linea": {
+      "estado": "intermitente",
+      "cortes_ultimas_24h": 37,
+      "ultima_caida": "2026-11-26 09:40",
+      "potencia_optica_dbm": -19.5
+    }
+  },
+  {
+    "id": "C-2077",
+    "nombre": "Mateo Quiroga (cliente ficticio)",
+    "plan": "Fibra 300",
+    "direccion": "Pasaje Las Moras 8, barrio Sur",
+    "zona": "Sur",
+    "linea": {
+      "estado": "sin señal",
+      "cortes_ultimas_24h": 1,
+      "ultima_caida": "2026-11-25 22:10",
+      "potencia_optica_dbm": -31.0
+    }
+  },
+  {
+    "id": "C-3310",
+    "nombre": "Ana Beltrán (cliente ficticia)",
+    "plan": "Fibra 50",
+    "direccion": "Av. del Puerto 77, barrio Centro",
+    "zona": "Centro",
+    "linea": {
+      "estado": "normal",
+      "cortes_ultimas_24h": 0,
+      "ultima_caida": "2026-10-02 03:15",
+      "potencia_optica_dbm": -18.2
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "P-2031": {
+    "id": "P-2031",
+    "cliente": {"nombre": "Mariela Quispe Rojas", "correo": "mariela.quispe@correo.ejemplo"},
+    "productos": [
+      {"nombre": "Licuadora de vidrio 1,5 L, 600 W", "cantidad": 1, "precio_bs": 480}
+    ],
+    "total_bs": 480,
+    "fecha_entrega": "2026-11-20",
+    "estado": "entregado"
+  },
+  "P-1877": {
+    "id": "P-1877",
+    "cliente": {"nombre": "Rodrigo Arce Villca", "correo": "rodrigo.arce@correo.ejemplo"},
+    "productos": [
+      {"nombre": "Juego de 4 vasos de vidrio templado", "cantidad": 1, "precio_bs": 60}
+    ],
+    "total_bs": 60,
+    "fecha_entrega": "2026-11-22",
+    "estado": "entregado"
+  },
+  "P-1502": {
+    "id": "P-1502",
+    "cliente": {"nombre": "Lucía Mamani Torrez", "correo": "lucia.mamani@correo.ejemplo"},
+    "productos": [
+      {"nombre": "Plancha a vapor 2200 W", "cantidad": 1, "precio_bs": 320}
+    ],
+    "total_bs": 320,
+    "fecha_entrega": "2026-09-30",
+    "estado": "entregado"
+  }
+}

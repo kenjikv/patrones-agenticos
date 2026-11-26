@@ -1,0 +1,16 @@
+[
+  {
+    "zona": "Norte",
+    "estado": "activa",
+    "descripcion": "Falla en el nodo óptico N-3: cortes intermitentes de pocos minutos",
+    "inicio": "2026-11-25 08:00",
+    "solucion_estimada": "2026-11-27 18:00"
+  },
+  {
+    "zona": "Centro",
+    "estado": "resuelta",
+    "descripcion": "Mantenimiento programado del nodo C-1",
+    "inicio": "2026-11-10 01:00",
+    "solucion_estimada": "2026-11-10 05:00"
+  }
+]

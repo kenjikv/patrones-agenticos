@@ -1,0 +1,26 @@
+2026-11-26 13:45:25 INFO  GET /stock/1897 200 40 ms
+2026-11-26 13:50:13 INFO  GET /stock/5938 200 67 ms
+2026-11-26 13:55:49 INFO  GET /stock/3248 200 72 ms
+2026-11-26 14:00:18 INFO  GET /stock/6375 200 55 ms
+2026-11-26 14:05:00 INFO  GET /stock/9149 200 95 ms
+2026-11-26 14:10:11 INFO  GET /stock/3116 200 88 ms
+2026-11-26 14:15:00 INFO  inicio de tarea programada sincronizar-catalogo (diaria 14:15)
+2026-11-26 14:15:34 INFO  GET /stock/4770 200 104 ms
+2026-11-26 14:17:18 INFO  sincronizar-catalogo: lote 1/12 procesado (1500 SKU)
+2026-11-26 14:19:07 INFO  sincronizar-catalogo: lote 2/12 procesado (1500 SKU)
+2026-11-26 14:20:35 INFO  GET /stock/6802 200 49 ms
+2026-11-26 14:21:12 WARN  CPU 94% durante sincronizar-catalogo
+2026-11-26 14:21:25 INFO  sincronizar-catalogo: lote 3/12 procesado (1500 SKU)
+2026-11-26 14:23:01 INFO  sincronizar-catalogo: lote 4/12 procesado (1500 SKU)
+2026-11-26 14:25:20 INFO  sincronizar-catalogo: lote 5/12 procesado (1500 SKU)
+2026-11-26 14:25:25 INFO  GET /stock/1693 200 95 ms
+2026-11-26 14:27:10 INFO  sincronizar-catalogo: lote 6/12 procesado (1500 SKU)
+2026-11-26 14:29:51 INFO  sincronizar-catalogo: lote 7/12 procesado (1500 SKU)
+2026-11-26 14:30:01 INFO  GET /stock/8532 200 49 ms
+2026-11-26 14:31:39 INFO  sincronizar-catalogo: lote 8/12 procesado (1500 SKU)
+2026-11-26 14:33:29 INFO  sincronizar-catalogo: lote 9/12 procesado (1500 SKU)
+2026-11-26 14:35:53 INFO  sincronizar-catalogo: lote 10/12 procesado (1500 SKU)
+2026-11-26 14:35:55 INFO  GET /stock/6129 200 113 ms
+2026-11-26 14:37:44 INFO  sincronizar-catalogo: lote 11/12 procesado (1500 SKU)
+2026-11-26 14:38:50 INFO  sincronizar-catalogo finalizada en 23 min 50 s, 18402 SKU actualizados
+2026-11-26 14:40:27 INFO  GET /stock/7626 200 93 ms

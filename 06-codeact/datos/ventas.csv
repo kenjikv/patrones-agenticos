@@ -1,0 +1,1524 @@
+fecha,sucursal,categoria,producto,cantidad,precio_unitario,vendedor
+2026-01-01,Cochabamba,Electrónica,Audífonos Pulso,4,309.5,Marco Rocha
+2026-01-01,La Paz,Hogar,Cafetera Andina,3,639.0,Jorge Mamani
+2026-01-01,La Paz,Librería,Cuaderno universitario,14,17.5,Diego Villca
+2026-01-01,Santa Cruz,Hogar,Cafetera Andina,2,647.0,Luis Justiniano
+2026-01-01,Santa Cruz,Hogar,Cafetera Andina,2,621.0,Luis Justiniano
+2026-01-01,Santa Cruz,Ropa,Zapatillas Trekking,2,550.0,Luis Justiniano
+2026-01-01,Santa Cruz,Librería,Calculadora científica,1,133.0,Carla Suárez
+2026-01-01,Santa Cruz,Hogar,Licuadora Turbo,1,480.0,Ana Rojas
+2026-01-01,Tarija,Ropa,Chamarra de plumas,1,685.0,Sofía Aramayo
+2026-01-02,Cochabamba,Ropa,Polera de algodón,17,92.0,Lucía Fernández
+2026-01-02,Cochabamba,Librería,Mochila escolar,2,207.5,Marco Rocha
+2026-01-02,Santa Cruz,Ropa,Polera de algodón,9,93.0,Luis Justiniano
+2026-01-02,Santa Cruz,Ropa,Zapatillas Trekking,3,545.0,Carla Suárez
+2026-01-02,Santa Cruz,Hogar,Cafetera Andina,4,617.5,Carla Suárez
+2026-01-02,Santa Cruz,Librería,Mochila escolar,2,199.5,Carla Suárez
+2026-01-02,Santa Cruz,Ropa,Polera de algodón,19,90.5,Luis Justiniano
+2026-01-02,Tarija,Electrónica,Audífonos Pulso,1,317.5,Sofía Aramayo
+2026-01-02,Tarija,Electrónica,Audífonos Pulso,2,319.5,Pablo Vaca
+2026-01-03,Cochabamba,Hogar,Juego de sartenes,4,385.5,Marco Rocha
+2026-01-03,Cochabamba,Librería,Cuaderno universitario,13,17.5,Lucía Fernández
+2026-01-03,La Paz,Ropa,Polera de algodón,11,93.0,Jorge Mamani
+2026-01-03,Santa Cruz,Ropa,Chamarra de plumas,2,701.0,Luis Justiniano
+2026-01-03,Santa Cruz,Ropa,Chamarra de plumas,1,701.5,Luis Justiniano
+2026-01-03,Santa Cruz,Librería,Cuaderno universitario,14,17.5,Ana Rojas
+2026-01-03,Tarija,Hogar,Juego de sartenes,4,385.0,Pablo Vaca
+2026-01-04,Cochabamba,Electrónica,Monitor Nítido 27,1,1848.0,Marco Rocha
+2026-01-04,Cochabamba,Electrónica,Laptop Vértice 14,1,5048.5,Marco Rocha
+2026-01-04,Cochabamba,Librería,Cuaderno universitario,18,18.0,Lucía Fernández
+2026-01-04,La Paz,Librería,Calculadora científica,4,134.0,Diego Villca
+2026-01-04,La Paz,Hogar,Cafetera Andina,2,623.0,Diego Villca
+2026-01-04,La Paz,Ropa,Polera de algodón,6,94.5,Jorge Mamani
+2026-01-04,La Paz,Ropa,Polera de algodón,-2,94.5,Jorge Mamani
+2026-01-04,Santa Cruz,Hogar,Juego de sartenes,3,375.5,Luis Justiniano
+2026-01-04,Santa Cruz,Hogar,Licuadora Turbo,2,456.5,Luis Justiniano
+2026-01-04,Santa Cruz,Hogar,Cafetera Andina,4,636.0,Ana Rojas
+2026-01-04,Santa Cruz,Ropa,Zapatillas Trekking,1,534.5,Luis Justiniano
+2026-01-05,Cochabamba,Librería,Cuaderno universitario,10,17.5,Marco Rocha
+2026-01-05,Cochabamba,Librería,Calculadora científica,4,140.0,Marco Rocha
+2026-01-05,Cochabamba,Librería,Cuaderno universitario,17,17.5,Lucía Fernández
+2026-01-05,Cochabamba,Librería,Cuaderno universitario,2,18.0,Lucía Fernández
+2026-01-05,La Paz,Librería,Cuaderno universitario,6,17.5,Diego Villca
+2026-01-05,La Paz,Librería,Cuaderno universitario,4,18.0,Jorge Mamani
+2026-01-05,Santa Cruz,Hogar,Cafetera Andina,1,626.5,Carla Suárez
+2026-01-05,Santa Cruz,Electrónica,Audífonos Pulso,2,314.0,Ana Rojas
+2026-01-05,Santa Cruz,Hogar,Cafetera Andina,1,639.0,Ana Rojas
+2026-01-05,Santa Cruz,Ropa,Polera de algodón,20,94.5,Carla Suárez
+2026-01-05,Santa Cruz,Electrónica,Audífonos Pulso,-2,314.0,Ana Rojas
+2026-01-05,Tarija,Electrónica,Monitor Nítido 27,2,1829.5,Pablo Vaca
+2026-01-05,Tarija,Librería,Cuaderno universitario,19,17.0,Pablo Vaca
+2026-01-05,Tarija,Hogar,Juego de sartenes,2,389.0,Sofía Aramayo
+2026-01-05,Tarija,Hogar,Cafetera Andina,3,627.5,Pablo Vaca
+2026-01-06,Cochabamba,Ropa,Polera de algodón,20,91.5,Marco Rocha
+2026-01-06,La Paz,Hogar,Licuadora Turbo,4,467.5,Jorge Mamani
+2026-01-06,La Paz,Ropa,Chamarra de plumas,4,696.5,Rosa Quispe
+2026-01-06,La Paz,Electrónica,Audífonos Pulso,2,315.5,Diego Villca
+2026-01-06,La Paz,Electrónica,Audífonos Pulso,1,314.0,Rosa Quispe
+2026-01-06,La Paz,Electrónica,Audífonos Pulso,1,306.5,Diego Villca
+2026-01-06,Santa Cruz,Librería,Calculadora científica,1,139.5,Ana Rojas
+2026-01-06,Santa Cruz,Ropa,Chamarra de plumas,2,691.5,Luis Justiniano
+2026-01-06,Tarija,Electrónica,Audífonos Pulso,1,315.0,Pablo Vaca
+2026-01-07,Cochabamba,Hogar,Juego de sartenes,3,371.5,Marco Rocha
+2026-01-07,Cochabamba,Ropa,Zapatillas Trekking,4,555.5,Marco Rocha
+2026-01-07,Cochabamba,Hogar,Juego de sartenes,4,376.0,Lucía Fernández
+2026-01-07,La Paz,Ropa,Polera de algodón,4,94.5,Diego Villca
+2026-01-07,La Paz,Ropa,Zapatillas Trekking,3,534.5,Diego Villca
+2026-01-07,Santa Cruz,Electrónica,Monitor Nítido 27,1,1805.0,Carla Suárez
+2026-01-07,Santa Cruz,Librería,Calculadora científica,1,139.0,Ana Rojas
+2026-01-07,Tarija,Hogar,Cafetera Andina,2,622.5,Pablo Vaca
+2026-01-07,Tarija,Hogar,Cafetera Andina,4,642.0,Sofía Aramayo
+2026-01-08,La Paz,Hogar,Juego de sartenes,1,383.5,Jorge Mamani
+2026-01-08,La Paz,Hogar,Cafetera Andina,3,647.5,Rosa Quispe
+2026-01-08,La Paz,Hogar,Cafetera Andina,4,642.0,Rosa Quispe
+2026-01-08,Santa Cruz,Librería,Cuaderno universitario,8,17.0,Carla Suárez
+2026-01-08,Tarija,Electrónica,Audífonos Pulso,3,316.5,Sofía Aramayo
+2026-01-09,La Paz,Ropa,Zapatillas Trekking,3,546.5,Rosa Quispe
+2026-01-09,La Paz,Librería,Cuaderno universitario,3,18.0,Jorge Mamani
+2026-01-09,La Paz,Ropa,Zapatillas Trekking,2,538.5,Rosa Quispe
+2026-01-09,Santa Cruz,Electrónica,Laptop Vértice 14,2,5112.5,Ana Rojas
+2026-01-09,Santa Cruz,Librería,Cuaderno universitario,12,17.5,Ana Rojas
+2026-01-09,Santa Cruz,Librería,Cuaderno universitario,11,18.0,Luis Justiniano
+2026-01-09,Santa Cruz,Librería,Cuaderno universitario,20,18.0,Ana Rojas
+2026-01-10,Cochabamba,Ropa,Zapatillas Trekking,2,552.0,Marco Rocha
+2026-01-10,Cochabamba,Librería,Calculadora científica,3,134.0,Lucía Fernández
+2026-01-10,La Paz,Ropa,Zapatillas Trekking,1,545.5,Diego Villca
+2026-01-10,La Paz,Librería,Calculadora científica,2,139.0,Rosa Quispe
+2026-01-10,La Paz,Ropa,Chamarra de plumas,3,710.0,Jorge Mamani
+2026-01-10,Santa Cruz,Hogar,Cafetera Andina,1,633.5,Ana Rojas
+2026-01-10,Santa Cruz,Electrónica,Laptop Vértice 14,1,5068.5,Carla Suárez
+2026-01-11,Cochabamba,Electrónica,Monitor Nítido 27,1,1803.5,Marco Rocha
+2026-01-11,La Paz,Electrónica,Monitor Nítido 27,1,1763.0,Diego Villca
+2026-01-11,La Paz,Ropa,Chamarra de plumas,3,688.5,Diego Villca
+2026-01-11,La Paz,Librería,Cuaderno universitario,4,18.0,Diego Villca
+2026-01-11,Santa Cruz,Electrónica,Audífonos Pulso,1,308.5,Luis Justiniano
+2026-01-11,Tarija,Electrónica,Monitor Nítido 27,1,1810.0,Sofía Aramayo
+2026-01-11,Tarija,Hogar,Cafetera Andina,2,638.5,Pablo Vaca
+2026-01-12,Cochabamba,Librería,Calculadora científica,3,134.5,Lucía Fernández
+2026-01-12,Cochabamba,Electrónica,Monitor Nítido 27,1,1765.5,Marco Rocha
+2026-01-12,Cochabamba,Ropa,Zapatillas Trekking,3,550.0,Marco Rocha
+2026-01-12,La Paz,Librería,Mochila escolar,3,207.0,Rosa Quispe
+2026-01-12,La Paz,Electrónica,Audífonos Pulso,4,305.5,Diego Villca
+2026-01-12,La Paz,Hogar,Cafetera Andina,3,621.0,Rosa Quispe
+2026-01-12,Santa Cruz,Hogar,Licuadora Turbo,2,478.0,Ana Rojas
+2026-01-12,Tarija,Hogar,Juego de sartenes,4,383.0,Pablo Vaca
+2026-01-12,Tarija,Hogar,Juego de sartenes,3,384.5,Pablo Vaca
+2026-01-12,Tarija,Hogar,Cafetera Andina,1,620.5,Pablo Vaca
+2026-01-13,Cochabamba,Librería,Mochila escolar,4,208.0,Lucía Fernández
+2026-01-13,Cochabamba,Electrónica,Audífonos Pulso,4,313.5,Marco Rocha
+2026-01-13,La Paz,Hogar,Cafetera Andina,3,618.5,Jorge Mamani
+2026-01-13,La Paz,Ropa,Zapatillas Trekking,4,532.5,Diego Villca
+2026-01-13,La Paz,Hogar,Cafetera Andina,2,631.0,Diego Villca
+2026-01-13,La Paz,Electrónica,Monitor Nítido 27,2,1821.0,Jorge Mamani
+2026-01-13,La Paz,Hogar,Juego de sartenes,4,383.5,Jorge Mamani
+2026-01-13,La Paz,Librería,Mochila escolar,1,204.5,Diego Villca
+2026-01-13,Santa Cruz,Librería,Cuaderno universitario,6,17.0,Carla Suárez
+2026-01-13,Santa Cruz,Ropa,Chamarra de plumas,2,697.0,Luis Justiniano
+2026-01-13,Santa Cruz,Librería,Calculadora científica,3,140.0,Ana Rojas
+2026-01-13,Tarija,Librería,Cuaderno universitario,15,17.5,Sofía Aramayo
+2026-01-13,Tarija,Ropa,Zapatillas Trekking,1,555.5,Sofía Aramayo
+2026-01-14,La Paz,Hogar,Licuadora Turbo,2,470.0,Diego Villca
+2026-01-14,Santa Cruz,Ropa,Polera de algodón,16,92.5,Ana Rojas
+2026-01-15,Cochabamba,Librería,Mochila escolar,3,209.0,Marco Rocha
+2026-01-15,Cochabamba,Hogar,Cafetera Andina,2,618.0,Marco Rocha
+2026-01-15,La Paz,Ropa,Polera de algodón,5,90.5,Rosa Quispe
+2026-01-15,Santa Cruz,Hogar,Cafetera Andina,3,624.0,Ana Rojas
+2026-01-15,Santa Cruz,Ropa,Polera de algodón,19,92.0,Carla Suárez
+2026-01-15,Santa Cruz,Librería,Cuaderno universitario,14,17.5,Carla Suárez
+2026-01-15,Santa Cruz,Hogar,Cafetera Andina,4,625.5,Ana Rojas
+2026-01-15,Santa Cruz,Librería,Calculadora científica,2,136.0,Ana Rojas
+2026-01-15,Tarija,Librería,Mochila escolar,4,203.5,Sofía Aramayo
+2026-01-15,Tarija,Electrónica,Laptop Vértice 14,1,5059.0,Pablo Vaca
+2026-01-16,Cochabamba,Librería,Calculadora científica,3,139.5,Lucía Fernández
+2026-01-16,Cochabamba,Electrónica,Monitor Nítido 27,1,1763.5,Lucía Fernández
+2026-01-16,Cochabamba,Librería,Calculadora científica,3,137.0,Marco Rocha
+2026-01-16,La Paz,Electrónica,Audífonos Pulso,1,312.0,Diego Villca
+2026-01-16,Santa Cruz,Ropa,Polera de algodón,9,92.5,Luis Justiniano
+2026-01-16,Tarija,Ropa,Polera de algodón,13,90.5,Pablo Vaca
+2026-01-17,Cochabamba,Hogar,Cafetera Andina,1,648.0,Lucía Fernández
+2026-01-17,Cochabamba,Ropa,Zapatillas Trekking,3,559.0,Marco Rocha
+2026-01-17,La Paz,Ropa,Polera de algodón,13,91.0,Jorge Mamani
+2026-01-17,La Paz,Electrónica,Audífonos Pulso,3,320.0,Rosa Quispe
+2026-01-17,La Paz,Ropa,Polera de algodón,10,91.0,Diego Villca
+2026-01-18,Cochabamba,Ropa,Polera de algodón,20,93.5,Marco Rocha
+2026-01-18,Santa Cruz,Ropa,Chamarra de plumas,3,701.5,Luis Justiniano
+2026-01-18,Santa Cruz,Electrónica,Monitor Nítido 27,1,1847.0,Luis Justiniano
+2026-01-18,Santa Cruz,Librería,Calculadora científica,1,139.5,Carla Suárez
+2026-01-18,Santa Cruz,Ropa,Polera de algodón,13,92.5,Ana Rojas
+2026-01-18,Santa Cruz,Hogar,Licuadora Turbo,2,469.5,Carla Suárez
+2026-01-18,Tarija,Hogar,Juego de sartenes,1,387.5,Pablo Vaca
+2026-01-18,Tarija,Electrónica,Laptop Vértice 14,1,5134.0,Sofía Aramayo
+2026-01-19,Cochabamba,Librería,Calculadora científica,4,133.5,Lucía Fernández
+2026-01-19,Cochabamba,Librería,Cuaderno universitario,15,17.5,Lucía Fernández
+2026-01-19,Cochabamba,Hogar,Licuadora Turbo,4,478.5,Lucía Fernández
+2026-01-19,Cochabamba,Ropa,Zapatillas Trekking,3,534.5,Marco Rocha
+2026-01-19,La Paz,Librería,Cuaderno universitario,2,17.0,Jorge Mamani
+2026-01-19,La Paz,Electrónica,Laptop Vértice 14,1,5078.0,Diego Villca
+2026-01-19,La Paz,Librería,Mochila escolar,2,208.5,Rosa Quispe
+2026-01-19,Santa Cruz,Hogar,Juego de sartenes,2,381.5,Ana Rojas
+2026-01-19,Santa Cruz,Electrónica,Audífonos Pulso,4,313.5,Luis Justiniano
+2026-01-19,Santa Cruz,Hogar,Cafetera Andina,2,639.0,Luis Justiniano
+2026-01-19,Santa Cruz,Electrónica,Laptop Vértice 14,2,5072.5,Carla Suárez
+2026-01-19,Tarija,Ropa,Zapatillas Trekking,4,548.5,Sofía Aramayo
+2026-01-19,Tarija,Hogar,Licuadora Turbo,2,465.0,Pablo Vaca
+2026-01-20,La Paz,Hogar,Licuadora Turbo,1,472.5,Jorge Mamani
+2026-01-20,La Paz,Librería,Calculadora científica,4,137.0,Jorge Mamani
+2026-01-20,La Paz,Hogar,Juego de sartenes,4,386.0,Jorge Mamani
+2026-01-20,Santa Cruz,Ropa,Zapatillas Trekking,4,546.5,Luis Justiniano
+2026-01-20,Santa Cruz,Ropa,Chamarra de plumas,1,705.0,Ana Rojas
+2026-01-20,Tarija,Librería,Cuaderno universitario,16,17.5,Sofía Aramayo
+2026-01-21,Santa Cruz,Electrónica,Audífonos Pulso,2,306.0,Luis Justiniano
+2026-01-21,Santa Cruz,Hogar,Juego de sartenes,4,374.0,Carla Suárez
+2026-01-21,Tarija,Hogar,Cafetera Andina,3,646.5,Sofía Aramayo
+2026-01-22,Cochabamba,Librería,Cuaderno universitario,11,18.0,Lucía Fernández
+2026-01-22,Cochabamba,Librería,Cuaderno universitario,13,17.5,Lucía Fernández
+2026-01-22,Cochabamba,Librería,Mochila escolar,2,204.5,Lucía Fernández
+2026-01-22,Santa Cruz,Librería,Cuaderno universitario,15,17.5,Luis Justiniano
+2026-01-22,Santa Cruz,Ropa,Chamarra de plumas,1,710.5,Ana Rojas
+2026-01-22,Santa Cruz,Electrónica,Audífonos Pulso,3,306.0,Ana Rojas
+2026-01-22,Tarija,Hogar,Juego de sartenes,3,375.0,Pablo Vaca
+2026-01-23,Cochabamba,Ropa,Zapatillas Trekking,4,534.5,Marco Rocha
+2026-01-23,La Paz,Ropa,Zapatillas Trekking,4,543.0,Diego Villca
+2026-01-23,La Paz,Librería,Mochila escolar,4,208.5,Jorge Mamani
+2026-01-23,La Paz,Electrónica,Laptop Vértice 14,1,5094.5,Rosa Quispe
+2026-01-23,La Paz,Librería,Mochila escolar,4,209.5,Rosa Quispe
+2026-01-23,Santa Cruz,Librería,Calculadora científica,1,139.5,Carla Suárez
+2026-01-23,Santa Cruz,Hogar,Cafetera Andina,4,649.0,Ana Rojas
+2026-01-23,Santa Cruz,Hogar,Juego de sartenes,3,370.5,Luis Justiniano
+2026-01-23,Tarija,Electrónica,Monitor Nítido 27,1,1803.0,Pablo Vaca
+2026-01-24,Cochabamba,Ropa,Polera de algodón,18,91.0,Marco Rocha
+2026-01-24,Cochabamba,Librería,Calculadora científica,3,138.0,Marco Rocha
+2026-01-24,La Paz,Electrónica,Monitor Nítido 27,1,1791.5,Rosa Quispe
+2026-01-24,La Paz,Electrónica,Laptop Vértice 14,2,4997.0,Rosa Quispe
+2026-01-24,La Paz,Librería,Mochila escolar,2,201.0,Rosa Quispe
+2026-01-24,La Paz,Librería,Mochila escolar,4,200.5,Diego Villca
+2026-01-24,Santa Cruz,Librería,Calculadora científica,3,134.5,Carla Suárez
+2026-01-24,Tarija,Electrónica,Monitor Nítido 27,1,1762.0,Pablo Vaca
+2026-01-24,Tarija,Ropa,Zapatillas Trekking,3,549.5,Pablo Vaca
+2026-01-25,Cochabamba,Electrónica,Laptop Vértice 14,2,4962.0,Lucía Fernández
+2026-01-25,La Paz,Electrónica,Laptop Vértice 14,1,5143.5,Diego Villca
+2026-01-25,Santa Cruz,Librería,Calculadora científica,2,135.5,Carla Suárez
+2026-01-25,Santa Cruz,Librería,Mochila escolar,1,205.5,Ana Rojas
+2026-01-25,Santa Cruz,Hogar,Juego de sartenes,2,385.0,Ana Rojas
+2026-01-25,Tarija,Librería,Mochila escolar,4,201.5,Sofía Aramayo
+2026-01-25,Tarija,Ropa,Chamarra de plumas,3,719.5,Pablo Vaca
+2026-01-25,Tarija,Ropa,Polera de algodón,15,92.0,Sofía Aramayo
+2026-01-26,La Paz,Ropa,Zapatillas Trekking,4,546.0,Jorge Mamani
+2026-01-26,La Paz,Ropa,Polera de algodón,13,94.0,Rosa Quispe
+2026-01-26,Santa Cruz,Hogar,Cafetera Andina,1,639.0,Luis Justiniano
+2026-01-26,Tarija,Hogar,Cafetera Andina,2,650.0,Sofía Aramayo
+2026-01-27,Cochabamba,Hogar,Cafetera Andina,3,636.0,Marco Rocha
+2026-01-27,Cochabamba,Librería,Cuaderno universitario,7,17.5,Lucía Fernández
+2026-01-27,Santa Cruz,Electrónica,Monitor Nítido 27,2,1774.5,Carla Suárez
+2026-01-27,Tarija,Ropa,Polera de algodón,19,94.5,Pablo Vaca
+2026-01-28,Cochabamba,Hogar,Cafetera Andina,4,636.5,Lucía Fernández
+2026-01-28,La Paz,Hogar,Cafetera Andina,2,620.5,Diego Villca
+2026-01-28,La Paz,Hogar,Cafetera Andina,2,627.5,Jorge Mamani
+2026-01-28,La Paz,Librería,Mochila escolar,1,200.5,Rosa Quispe
+2026-01-28,Santa Cruz,Ropa,Polera de algodón,16,91.0,Luis Justiniano
+2026-01-28,Santa Cruz,Librería,Mochila escolar,3,206.0,Ana Rojas
+2026-01-29,Cochabamba,Librería,Calculadora científica,4,134.5,Marco Rocha
+2026-01-29,La Paz,Ropa,Polera de algodón,9,92.5,Jorge Mamani
+2026-01-29,La Paz,Librería,Calculadora científica,2,137.0,Rosa Quispe
+2026-01-29,La Paz,Hogar,Licuadora Turbo,4,457.5,Rosa Quispe
+2026-01-29,Santa Cruz,Hogar,Cafetera Andina,4,624.5,Carla Suárez
+2026-01-29,Santa Cruz,Ropa,Zapatillas Trekking,3,559.0,Luis Justiniano
+2026-01-29,Santa Cruz,Electrónica,Audífonos Pulso,2,317.0,Luis Justiniano
+2026-01-29,Santa Cruz,Ropa,Zapatillas Trekking,3,550.0,Carla Suárez
+2026-01-29,Santa Cruz,Electrónica,Laptop Vértice 14,1,5026.0,Luis Justiniano
+2026-01-29,Tarija,Electrónica,Laptop Vértice 14,1,5032.0,Pablo Vaca
+2026-01-29,Tarija,Librería,Cuaderno universitario,4,17.5,Pablo Vaca
+2026-01-30,Cochabamba,Electrónica,Audífonos Pulso,4,312.0,Lucía Fernández
+2026-01-30,La Paz,Ropa,Polera de algodón,9,94.5,Diego Villca
+2026-01-30,La Paz,Ropa,Chamarra de plumas,1,689.0,Diego Villca
+2026-01-30,La Paz,Ropa,Zapatillas Trekking,4,534.5,Jorge Mamani
+2026-01-30,La Paz,Ropa,Zapatillas Trekking,2,559.5,Jorge Mamani
+2026-01-30,Santa Cruz,Librería,Cuaderno universitario,13,18.0,Ana Rojas
+2026-01-30,Santa Cruz,Ropa,Chamarra de plumas,3,692.5,Carla Suárez
+2026-01-30,Tarija,Hogar,Juego de sartenes,1,375.0,Pablo Vaca
+2026-01-31,Cochabamba,Librería,Calculadora científica,4,135.5,Lucía Fernández
+2026-01-31,Cochabamba,Hogar,Licuadora Turbo,3,470.0,Lucía Fernández
+2026-01-31,La Paz,Ropa,Chamarra de plumas,1,708.5,Diego Villca
+2026-01-31,Santa Cruz,Hogar,Cafetera Andina,3,622.5,Ana Rojas
+2026-01-31,Santa Cruz,Electrónica,Audífonos Pulso,2,308.5,Carla Suárez
+2026-01-31,Tarija,Ropa,Zapatillas Trekking,4,544.0,Sofía Aramayo
+2026-02-01,Santa Cruz,Hogar,Cafetera Andina,3,647.5,Ana Rojas
+2026-02-01,Santa Cruz,Electrónica,Audífonos Pulso,4,312.5,Ana Rojas
+2026-02-01,Santa Cruz,Ropa,Polera de algodón,14,91.5,Carla Suárez
+2026-02-01,Santa Cruz,Ropa,Chamarra de plumas,3,718.0,Luis Justiniano
+2026-02-01,Tarija,Hogar,Cafetera Andina,1,637.0,Sofía Aramayo
+2026-02-02,La Paz,Ropa,Chamarra de plumas,3,694.0,Diego Villca
+2026-02-02,La Paz,Librería,Calculadora científica,3,136.0,Rosa Quispe
+2026-02-02,La Paz,Electrónica,Laptop Vértice 14,1,5062.5,Diego Villca
+2026-02-02,La Paz,Electrónica,Monitor Nítido 27,1,1767.5,Jorge Mamani
+2026-02-02,La Paz,Hogar,Juego de sartenes,3,378.0,Rosa Quispe
+2026-02-02,La Paz,Hogar,Cafetera Andina,2,619.5,Diego Villca
+2026-02-02,Santa Cruz,Hogar,Cafetera Andina,4,623.0,Ana Rojas
+2026-02-02,Santa Cruz,Ropa,Zapatillas Trekking,1,551.0,Carla Suárez
+2026-02-02,Santa Cruz,Librería,Mochila escolar,3,200.5,Luis Justiniano
+2026-02-02,Tarija,Hogar,Juego de sartenes,3,376.5,Pablo Vaca
+2026-02-03,Cochabamba,Librería,Mochila escolar,3,202.5,Marco Rocha
+2026-02-03,La Paz,Electrónica,Audífonos Pulso,4,314.0,Jorge Mamani
+2026-02-03,Santa Cruz,Ropa,Chamarra de plumas,3,716.5,Carla Suárez
+2026-02-03,Santa Cruz,Ropa,Polera de algodón,4,93.5,Ana Rojas
+2026-02-04,Cochabamba,Hogar,Licuadora Turbo,1,461.0,Lucía Fernández
+2026-02-04,Cochabamba,Electrónica,Audífonos Pulso,2,307.0,Lucía Fernández
+2026-02-04,Cochabamba,Electrónica,Audífonos Pulso,4,317.0,Lucía Fernández
+2026-02-04,Santa Cruz,Electrónica,Monitor Nítido 27,2,1843.0,Luis Justiniano
+2026-02-04,Tarija,Electrónica,Audífonos Pulso,4,313.0,Sofía Aramayo
+2026-02-05,Cochabamba,Librería,Calculadora científica,2,139.5,Lucía Fernández
+2026-02-05,La Paz,Librería,Calculadora científica,3,139.0,Diego Villca
+2026-02-05,La Paz,Librería,Mochila escolar,2,202.0,Jorge Mamani
+2026-02-05,Santa Cruz,Electrónica,Monitor Nítido 27,1,1791.5,Carla Suárez
+2026-02-05,Santa Cruz,Electrónica,Monitor Nítido 27,2,1830.0,Carla Suárez
+2026-02-05,Santa Cruz,Hogar,Cafetera Andina,1,640.5,Luis Justiniano
+2026-02-05,Santa Cruz,Electrónica,Monitor Nítido 27,1,1805.0,Carla Suárez
+2026-02-05,Santa Cruz,Ropa,Zapatillas Trekking,4,553.5,Carla Suárez
+2026-02-05,Santa Cruz,Electrónica,Monitor Nítido 27,-1,1791.5,Carla Suárez
+2026-02-05,Tarija,Ropa,Polera de algodón,12,95.0,Pablo Vaca
+2026-02-05,Tarija,Hogar,Juego de sartenes,1,389.0,Pablo Vaca
+2026-02-06,Cochabamba,Hogar,Juego de sartenes,2,389.0,Marco Rocha
+2026-02-06,La Paz,Hogar,Juego de sartenes,2,380.0,Rosa Quispe
+2026-02-06,La Paz,Electrónica,Laptop Vértice 14,1,5005.0,Diego Villca
+2026-02-06,La Paz,Ropa,Polera de algodón,2,93.5,Rosa Quispe
+2026-02-06,Santa Cruz,Librería,Cuaderno universitario,18,17.5,Ana Rojas
+2026-02-06,Santa Cruz,Hogar,Juego de sartenes,2,378.0,Carla Suárez
+2026-02-06,Tarija,Hogar,Cafetera Andina,1,622.0,Sofía Aramayo
+2026-02-07,Cochabamba,Hogar,Cafetera Andina,3,644.5,Lucía Fernández
+2026-02-07,La Paz,Ropa,Zapatillas Trekking,4,553.5,Rosa Quispe
+2026-02-07,La Paz,Electrónica,Monitor Nítido 27,1,1787.0,Jorge Mamani
+2026-02-07,La Paz,Librería,Cuaderno universitario,8,17.5,Rosa Quispe
+2026-02-07,La Paz,Ropa,Zapatillas Trekking,4,551.5,Rosa Quispe
+2026-02-07,La Paz,Hogar,Juego de sartenes,3,373.5,Rosa Quispe
+2026-02-07,La Paz,Librería,Mochila escolar,3,205.5,Rosa Quispe
+2026-02-07,La Paz,Ropa,Zapatillas Trekking,2,548.5,Diego Villca
+2026-02-07,La Paz,Electrónica,Monitor Nítido 27,-1,1787.0,Jorge Mamani
+2026-02-07,Santa Cruz,Librería,Mochila escolar,3,209.5,Luis Justiniano
+2026-02-07,Santa Cruz,Ropa,Chamarra de plumas,1,693.0,Ana Rojas
+2026-02-07,Santa Cruz,Ropa,Chamarra de plumas,3,686.0,Carla Suárez
+2026-02-07,Tarija,Hogar,Juego de sartenes,3,382.5,Sofía Aramayo
+2026-02-08,Cochabamba,Electrónica,Monitor Nítido 27,2,1826.0,Lucía Fernández
+2026-02-08,Cochabamba,Hogar,Cafetera Andina,1,636.0,Lucía Fernández
+2026-02-08,Cochabamba,Electrónica,Laptop Vértice 14,2,5079.5,Marco Rocha
+2026-02-08,La Paz,Hogar,Cafetera Andina,2,620.5,Rosa Quispe
+2026-02-08,La Paz,Hogar,Cafetera Andina,2,640.5,Rosa Quispe
+2026-02-08,Santa Cruz,Hogar,Licuadora Turbo,1,475.5,Carla Suárez
+2026-02-08,Santa Cruz,Librería,Calculadora científica,4,134.0,Luis Justiniano
+2026-02-08,Santa Cruz,Ropa,Polera de algodón,7,91.5,Carla Suárez
+2026-02-08,Tarija,Electrónica,Audífonos Pulso,1,311.5,Sofía Aramayo
+2026-02-09,Cochabamba,Ropa,Polera de algodón,8,91.0,Lucía Fernández
+2026-02-09,Cochabamba,Hogar,Cafetera Andina,1,650.0,Marco Rocha
+2026-02-09,La Paz,Electrónica,Laptop Vértice 14,1,5031.5,Jorge Mamani
+2026-02-09,La Paz,Electrónica,Laptop Vértice 14,2,5040.5,Jorge Mamani
+2026-02-09,Santa Cruz,Hogar,Licuadora Turbo,3,477.5,Ana Rojas
+2026-02-09,Santa Cruz,Ropa,Zapatillas Trekking,2,549.0,Carla Suárez
+2026-02-09,Santa Cruz,Electrónica,Laptop Vértice 14,1,5049.0,Luis Justiniano
+2026-02-09,Tarija,Ropa,Chamarra de plumas,1,700.0,Sofía Aramayo
+2026-02-10,La Paz,Librería,Mochila escolar,4,209.0,Jorge Mamani
+2026-02-10,Santa Cruz,Librería,Mochila escolar,3,208.0,Carla Suárez
+2026-02-10,Santa Cruz,Librería,Calculadora científica,2,139.0,Carla Suárez
+2026-02-10,Santa Cruz,Librería,Calculadora científica,3,138.5,Luis Justiniano
+2026-02-10,Santa Cruz,Hogar,Juego de sartenes,2,386.5,Carla Suárez
+2026-02-10,Tarija,Hogar,Cafetera Andina,1,637.5,Sofía Aramayo
+2026-02-11,Cochabamba,Electrónica,Laptop Vértice 14,1,5132.5,Lucía Fernández
+2026-02-11,Cochabamba,Librería,Calculadora científica,1,136.5,Marco Rocha
+2026-02-11,La Paz,Librería,Mochila escolar,2,203.5,Diego Villca
+2026-02-11,La Paz,Librería,Calculadora científica,2,139.0,Rosa Quispe
+2026-02-11,Santa Cruz,Electrónica,Monitor Nítido 27,1,1841.5,Ana Rojas
+2026-02-11,Santa Cruz,Electrónica,Audífonos Pulso,3,316.0,Ana Rojas
+2026-02-11,Santa Cruz,Ropa,Zapatillas Trekking,4,551.5,Carla Suárez
+2026-02-11,Santa Cruz,Librería,Cuaderno universitario,4,17.5,Carla Suárez
+2026-02-11,Tarija,Ropa,Polera de algodón,18,90.5,Pablo Vaca
+2026-02-11,Tarija,Librería,Cuaderno universitario,16,18.0,Pablo Vaca
+2026-02-12,Cochabamba,Librería,Calculadora científica,1,133.5,Marco Rocha
+2026-02-12,Cochabamba,Hogar,Cafetera Andina,1,649.5,Lucía Fernández
+2026-02-12,Cochabamba,Librería,Cuaderno universitario,5,17.5,Lucía Fernández
+2026-02-12,La Paz,Hogar,Licuadora Turbo,4,461.5,Jorge Mamani
+2026-02-12,La Paz,Electrónica,Monitor Nítido 27,1,1824.0,Diego Villca
+2026-02-13,Cochabamba,Ropa,Chamarra de plumas,2,685.0,Marco Rocha
+2026-02-13,Cochabamba,Ropa,Zapatillas Trekking,3,535.0,Marco Rocha
+2026-02-13,La Paz,Hogar,Juego de sartenes,2,374.5,Rosa Quispe
+2026-02-13,La Paz,Hogar,Cafetera Andina,1,646.0,Jorge Mamani
+2026-02-13,La Paz,Electrónica,Laptop Vértice 14,2,5029.0,Diego Villca
+2026-02-13,La Paz,Ropa,Polera de algodón,2,91.0,Jorge Mamani
+2026-02-13,La Paz,Electrónica,Laptop Vértice 14,2,4941.0,Diego Villca
+2026-02-13,La Paz,Hogar,Cafetera Andina,2,625.0,Jorge Mamani
+2026-02-13,Santa Cruz,Hogar,Licuadora Turbo,4,476.0,Ana Rojas
+2026-02-13,Santa Cruz,Electrónica,Monitor Nítido 27,1,1770.0,Luis Justiniano
+2026-02-13,Tarija,Hogar,Cafetera Andina,4,631.0,Pablo Vaca
+2026-02-13,Tarija,Hogar,Juego de sartenes,4,382.0,Sofía Aramayo
+2026-02-14,Cochabamba,Electrónica,Audífonos Pulso,4,316.0,Lucía Fernández
+2026-02-14,Cochabamba,Hogar,Juego de sartenes,4,385.0,Marco Rocha
+2026-02-14,Cochabamba,Electrónica,Audífonos Pulso,2,310.5,Lucía Fernández
+2026-02-14,Cochabamba,Librería,Mochila escolar,4,207.5,Marco Rocha
+2026-02-14,Cochabamba,Electrónica,Monitor Nítido 27,2,1810.5,Lucía Fernández
+2026-02-14,La Paz,Electrónica,Audífonos Pulso,4,305.0,Jorge Mamani
+2026-02-14,La Paz,Hogar,Licuadora Turbo,1,464.0,Jorge Mamani
+2026-02-14,La Paz,Electrónica,Monitor Nítido 27,2,1764.0,Rosa Quispe
+2026-02-14,Santa Cruz,Electrónica,Audífonos Pulso,1,317.0,Luis Justiniano
+2026-02-14,Santa Cruz,Hogar,Cafetera Andina,4,626.0,Ana Rojas
+2026-02-14,Santa Cruz,Electrónica,Monitor Nítido 27,2,1837.0,Luis Justiniano
+2026-02-14,Santa Cruz,Hogar,Juego de sartenes,2,385.5,Luis Justiniano
+2026-02-14,Tarija,Hogar,Cafetera Andina,1,633.0,Sofía Aramayo
+2026-02-14,Tarija,Electrónica,Monitor Nítido 27,1,1828.5,Pablo Vaca
+2026-02-15,Cochabamba,Librería,Mochila escolar,1,206.0,Marco Rocha
+2026-02-15,Cochabamba,Ropa,Polera de algodón,5,95.0,Lucía Fernández
+2026-02-15,La Paz,Ropa,Polera de algodón,8,92.5,Jorge Mamani
+2026-02-15,La Paz,Librería,Mochila escolar,1,209.5,Diego Villca
+2026-02-15,Santa Cruz,Librería,Mochila escolar,1,208.0,Ana Rojas
+2026-02-15,Santa Cruz,Hogar,Licuadora Turbo,3,472.0,Carla Suárez
+2026-02-15,Santa Cruz,Librería,Cuaderno universitario,17,17.5,Carla Suárez
+2026-02-15,Santa Cruz,Electrónica,Monitor Nítido 27,2,1791.0,Ana Rojas
+2026-02-15,Santa Cruz,Ropa,Zapatillas Trekking,3,559.5,Luis Justiniano
+2026-02-16,Cochabamba,Hogar,Cafetera Andina,1,631.5,Marco Rocha
+2026-02-16,La Paz,Electrónica,Monitor Nítido 27,2,1765.5,Diego Villca
+2026-02-16,La Paz,Librería,Cuaderno universitario,10,17.5,Diego Villca
+2026-02-17,Cochabamba,Librería,Mochila escolar,1,205.0,Marco Rocha
+2026-02-17,Cochabamba,Electrónica,Laptop Vértice 14,1,5143.0,Marco Rocha
+2026-02-17,Cochabamba,Librería,Calculadora científica,3,138.5,Lucía Fernández
+2026-02-17,La Paz,Librería,Calculadora científica,1,135.0,Diego Villca
+2026-02-17,Santa Cruz,Ropa,Chamarra de plumas,1,713.5,Carla Suárez
+2026-02-17,Santa Cruz,Electrónica,Laptop Vértice 14,1,5193.5,Luis Justiniano
+2026-02-17,Santa Cruz,Hogar,Cafetera Andina,3,628.0,Carla Suárez
+2026-02-17,Santa Cruz,Hogar,Licuadora Turbo,3,459.0,Ana Rojas
+2026-02-17,Santa Cruz,Hogar,Juego de sartenes,4,377.0,Carla Suárez
+2026-02-17,Tarija,Librería,Cuaderno universitario,9,17.5,Pablo Vaca
+2026-02-17,Tarija,Electrónica,Audífonos Pulso,4,313.0,Sofía Aramayo
+2026-02-18,Cochabamba,Electrónica,Audífonos Pulso,3,311.5,Marco Rocha
+2026-02-18,Cochabamba,Electrónica,Audífonos Pulso,2,315.5,Marco Rocha
+2026-02-18,Cochabamba,Hogar,Juego de sartenes,3,373.5,Lucía Fernández
+2026-02-18,Cochabamba,Hogar,Licuadora Turbo,2,471.0,Marco Rocha
+2026-02-18,Cochabamba,Hogar,Licuadora Turbo,1,471.5,Marco Rocha
+2026-02-18,La Paz,Librería,Mochila escolar,1,202.5,Rosa Quispe
+2026-02-18,La Paz,Librería,Mochila escolar,1,209.5,Jorge Mamani
+2026-02-18,Santa Cruz,Electrónica,Monitor Nítido 27,2,1766.5,Carla Suárez
+2026-02-18,Santa Cruz,Hogar,Licuadora Turbo,1,475.5,Carla Suárez
+2026-02-18,Santa Cruz,Electrónica,Audífonos Pulso,3,313.5,Carla Suárez
+2026-02-18,Tarija,Ropa,Zapatillas Trekking,1,553.0,Sofía Aramayo
+2026-02-19,La Paz,Librería,Mochila escolar,3,207.0,Jorge Mamani
+2026-02-19,La Paz,Librería,Cuaderno universitario,14,18.0,Diego Villca
+2026-02-19,La Paz,Librería,Calculadora científica,4,134.0,Jorge Mamani
+2026-02-19,La Paz,Librería,Mochila escolar,1,206.0,Diego Villca
+2026-02-19,La Paz,Electrónica,Audífonos Pulso,3,305.0,Jorge Mamani
+2026-02-19,Santa Cruz,Ropa,Zapatillas Trekking,1,549.5,Ana Rojas
+2026-02-19,Santa Cruz,Librería,Cuaderno universitario,17,17.5,Luis Justiniano
+2026-02-19,Santa Cruz,Librería,Mochila escolar,2,205.0,Carla Suárez
+2026-02-19,Tarija,Ropa,Polera de algodón,14,95.0,Sofía Aramayo
+2026-02-20,Cochabamba,Librería,Cuaderno universitario,14,17.0,Lucía Fernández
+2026-02-20,Cochabamba,Librería,Mochila escolar,4,204.0,Lucía Fernández
+2026-02-20,La Paz,Hogar,Licuadora Turbo,1,461.5,Rosa Quispe
+2026-02-20,La Paz,Hogar,Licuadora Turbo,3,468.5,Rosa Quispe
+2026-02-20,Santa Cruz,Hogar,Licuadora Turbo,1,463.5,Ana Rojas
+2026-02-20,Santa Cruz,Electrónica,Laptop Vértice 14,2,4984.0,Carla Suárez
+2026-02-20,Tarija,Librería,Calculadora científica,3,135.5,Pablo Vaca
+2026-02-20,Tarija,Electrónica,Monitor Nítido 27,2,1814.0,Sofía Aramayo
+2026-02-20,Tarija,Ropa,Zapatillas Trekking,2,543.0,Pablo Vaca
+2026-02-21,La Paz,Librería,Calculadora científica,1,137.0,Jorge Mamani
+2026-02-21,La Paz,Librería,Mochila escolar,1,201.5,Rosa Quispe
+2026-02-21,Santa Cruz,Hogar,Cafetera Andina,2,649.0,Carla Suárez
+2026-02-21,Santa Cruz,Electrónica,Monitor Nítido 27,2,1849.0,Luis Justiniano
+2026-02-21,Santa Cruz,Electrónica,Monitor Nítido 27,2,1763.0,Carla Suárez
+2026-02-21,Santa Cruz,Electrónica,Monitor Nítido 27,1,1812.5,Luis Justiniano
+2026-02-21,Santa Cruz,Hogar,Juego de sartenes,2,373.5,Ana Rojas
+2026-02-21,Santa Cruz,Ropa,Zapatillas Trekking,2,555.5,Carla Suárez
+2026-02-21,Santa Cruz,Librería,Mochila escolar,2,203.5,Luis Justiniano
+2026-02-21,Santa Cruz,Hogar,Licuadora Turbo,2,458.5,Carla Suárez
+2026-02-21,Tarija,Hogar,Licuadora Turbo,2,479.5,Pablo Vaca
+2026-02-22,La Paz,Ropa,Polera de algodón,20,93.5,Jorge Mamani
+2026-02-22,Santa Cruz,Hogar,Juego de sartenes,4,378.0,Ana Rojas
+2026-02-22,Santa Cruz,Librería,Cuaderno universitario,4,17.0,Luis Justiniano
+2026-02-22,Santa Cruz,Electrónica,Audífonos Pulso,1,307.5,Luis Justiniano
+2026-02-22,Santa Cruz,Electrónica,Audífonos Pulso,3,307.5,Carla Suárez
+2026-02-23,La Paz,Hogar,Cafetera Andina,2,621.0,Jorge Mamani
+2026-02-23,La Paz,Librería,Calculadora científica,3,133.5,Diego Villca
+2026-02-23,Tarija,Hogar,Licuadora Turbo,1,456.5,Sofía Aramayo
+2026-02-23,Tarija,Electrónica,Laptop Vértice 14,2,5086.0,Pablo Vaca
+2026-02-23,Tarija,Ropa,Chamarra de plumas,1,697.0,Sofía Aramayo
+2026-02-23,Tarija,Ropa,Polera de algodón,4,92.0,Sofía Aramayo
+2026-02-23,Tarija,Electrónica,Audífonos Pulso,2,311.5,Sofía Aramayo
+2026-02-23,Tarija,Electrónica,Monitor Nítido 27,2,1822.0,Sofía Aramayo
+2026-02-24,Cochabamba,Hogar,Juego de sartenes,4,389.5,Marco Rocha
+2026-02-24,Cochabamba,Electrónica,Laptop Vértice 14,1,5197.5,Lucía Fernández
+2026-02-24,Cochabamba,Ropa,Chamarra de plumas,3,716.0,Lucía Fernández
+2026-02-24,Cochabamba,Ropa,Chamarra de plumas,1,714.5,Lucía Fernández
+2026-02-24,La Paz,Librería,Cuaderno universitario,8,18.0,Jorge Mamani
+2026-02-24,La Paz,Hogar,Cafetera Andina,2,644.0,Jorge Mamani
+2026-02-24,Santa Cruz,Librería,Mochila escolar,4,201.5,Carla Suárez
+2026-02-24,Santa Cruz,Librería,Calculadora científica,2,137.5,Carla Suárez
+2026-02-24,Santa Cruz,Ropa,Chamarra de plumas,3,695.5,Carla Suárez
+2026-02-24,Santa Cruz,Electrónica,Audífonos Pulso,1,316.0,Ana Rojas
+2026-02-24,Tarija,Hogar,Juego de sartenes,2,389.5,Pablo Vaca
+2026-02-24,Tarija,Librería,Cuaderno universitario,17,18.0,Sofía Aramayo
+2026-02-25,Cochabamba,Electrónica,Monitor Nítido 27,2,1774.0,Marco Rocha
+2026-02-25,Cochabamba,Librería,Mochila escolar,1,205.0,Marco Rocha
+2026-02-25,La Paz,Librería,Mochila escolar,4,209.5,Diego Villca
+2026-02-25,La Paz,Ropa,Zapatillas Trekking,4,549.5,Jorge Mamani
+2026-02-25,La Paz,Librería,Mochila escolar,1,204.5,Jorge Mamani
+2026-02-25,La Paz,Ropa,Polera de algodón,11,94.5,Rosa Quispe
+2026-02-26,Cochabamba,Librería,Calculadora científica,4,134.0,Lucía Fernández
+2026-02-26,La Paz,Electrónica,Laptop Vértice 14,2,5022.0,Diego Villca
+2026-02-26,Santa Cruz,Electrónica,Monitor Nítido 27,2,1781.5,Carla Suárez
+2026-02-26,Santa Cruz,Librería,Cuaderno universitario,3,17.5,Ana Rojas
+2026-02-26,Santa Cruz,Hogar,Juego de sartenes,4,388.5,Carla Suárez
+2026-02-26,Tarija,Hogar,Juego de sartenes,3,380.0,Pablo Vaca
+2026-02-27,Cochabamba,Ropa,Chamarra de plumas,3,706.5,Marco Rocha
+2026-02-27,Cochabamba,Librería,Calculadora científica,1,133.5,Marco Rocha
+2026-02-27,Cochabamba,Electrónica,Monitor Nítido 27,2,1841.0,Marco Rocha
+2026-02-27,La Paz,Electrónica,Audífonos Pulso,1,309.0,Diego Villca
+2026-02-27,La Paz,Ropa,Polera de algodón,2,93.0,Jorge Mamani
+2026-02-27,La Paz,Librería,Mochila escolar,3,206.5,Jorge Mamani
+2026-02-27,La Paz,Ropa,Chamarra de plumas,1,707.5,Rosa Quispe
+2026-02-27,La Paz,Electrónica,Audífonos Pulso,4,308.5,Rosa Quispe
+2026-02-27,La Paz,Hogar,Licuadora Turbo,2,476.0,Diego Villca
+2026-02-27,Santa Cruz,Hogar,Licuadora Turbo,2,458.5,Carla Suárez
+2026-02-27,Tarija,Electrónica,Laptop Vértice 14,1,5065.0,Sofía Aramayo
+2026-02-28,Cochabamba,Ropa,Chamarra de plumas,4,684.0,Lucía Fernández
+2026-02-28,Cochabamba,Hogar,Licuadora Turbo,1,466.5,Lucía Fernández
+2026-02-28,La Paz,Librería,Cuaderno universitario,11,18.0,Rosa Quispe
+2026-02-28,Santa Cruz,Librería,Cuaderno universitario,15,17.5,Luis Justiniano
+2026-02-28,Santa Cruz,Hogar,Juego de sartenes,3,380.5,Luis Justiniano
+2026-02-28,Tarija,Ropa,Polera de algodón,14,93.0,Sofía Aramayo
+2026-02-28,Tarija,Electrónica,Monitor Nítido 27,1,1793.0,Sofía Aramayo
+2026-03-01,Cochabamba,Electrónica,Monitor Nítido 27,1,1795.0,Marco Rocha
+2026-03-01,La Paz,Ropa,Zapatillas Trekking,1,553.5,Diego Villca
+2026-03-01,Santa Cruz,Ropa,Zapatillas Trekking,4,537.5,Ana Rojas
+2026-03-01,Santa Cruz,Electrónica,Laptop Vértice 14,2,5130.5,Luis Justiniano
+2026-03-01,Tarija,Ropa,Chamarra de plumas,2,702.0,Pablo Vaca
+2026-03-02,Cochabamba,Hogar,Juego de sartenes,2,387.5,Marco Rocha
+2026-03-02,Cochabamba,Ropa,Chamarra de plumas,2,693.0,Lucía Fernández
+2026-03-02,La Paz,Librería,Cuaderno universitario,8,17.5,Jorge Mamani
+2026-03-02,La Paz,Ropa,Polera de algodón,20,93.0,Diego Villca
+2026-03-02,Santa Cruz,Librería,Cuaderno universitario,5,17.5,Carla Suárez
+2026-03-02,Santa Cruz,Electrónica,Monitor Nítido 27,1,1810.5,Carla Suárez
+2026-03-02,Tarija,Librería,Cuaderno universitario,7,17.5,Pablo Vaca
+2026-03-02,Tarija,Electrónica,Audífonos Pulso,2,309.5,Sofía Aramayo
+2026-03-02,Tarija,Hogar,Licuadora Turbo,3,478.0,Pablo Vaca
+2026-03-03,La Paz,Ropa,Zapatillas Trekking,3,558.5,Jorge Mamani
+2026-03-03,Santa Cruz,Electrónica,Laptop Vértice 14,1,5023.0,Luis Justiniano
+2026-03-03,Santa Cruz,Librería,Cuaderno universitario,17,17.5,Ana Rojas
+2026-03-03,Tarija,Hogar,Cafetera Andina,4,649.5,Sofía Aramayo
+2026-03-04,Cochabamba,Ropa,Zapatillas Trekking,2,549.0,Lucía Fernández
+2026-03-04,Cochabamba,Electrónica,Laptop Vértice 14,1,5188.5,Marco Rocha
+2026-03-04,La Paz,Electrónica,Audífonos Pulso,3,318.5,Diego Villca
+2026-03-04,La Paz,Hogar,Cafetera Andina,2,627.0,Jorge Mamani
+2026-03-04,La Paz,Electrónica,Monitor Nítido 27,1,1765.5,Jorge Mamani
+2026-03-04,Santa Cruz,Hogar,Cafetera Andina,3,627.5,Carla Suárez
+2026-03-05,Cochabamba,Hogar,Cafetera Andina,4,623.0,Marco Rocha
+2026-03-05,Cochabamba,Hogar,Cafetera Andina,2,641.5,Marco Rocha
+2026-03-05,Cochabamba,Ropa,Zapatillas Trekking,3,532.5,Marco Rocha
+2026-03-05,La Paz,Hogar,Juego de sartenes,4,378.5,Jorge Mamani
+2026-03-05,La Paz,Electrónica,Audífonos Pulso,4,305.0,Rosa Quispe
+2026-03-05,Santa Cruz,Librería,Calculadora científica,4,135.0,Luis Justiniano
+2026-03-05,Santa Cruz,Electrónica,Monitor Nítido 27,1,1808.0,Carla Suárez
+2026-03-05,Tarija,Electrónica,Monitor Nítido 27,2,1813.0,Pablo Vaca
+2026-03-05,Tarija,Librería,Cuaderno universitario,20,17.5,Sofía Aramayo
+2026-03-06,Cochabamba,Hogar,Juego de sartenes,3,386.5,Lucía Fernández
+2026-03-06,Cochabamba,Hogar,Licuadora Turbo,3,458.0,Lucía Fernández
+2026-03-06,La Paz,Librería,Mochila escolar,3,200.0,Rosa Quispe
+2026-03-06,Santa Cruz,Librería,Cuaderno universitario,13,17.0,Ana Rojas
+2026-03-06,Santa Cruz,Ropa,Chamarra de plumas,3,718.0,Luis Justiniano
+2026-03-06,Santa Cruz,Ropa,Zapatillas Trekking,4,532.0,Carla Suárez
+2026-03-06,Tarija,Electrónica,Audífonos Pulso,2,317.0,Sofía Aramayo
+2026-03-06,Tarija,Ropa,Zapatillas Trekking,2,533.0,Sofía Aramayo
+2026-03-07,Cochabamba,Ropa,Zapatillas Trekking,2,534.5,Marco Rocha
+2026-03-07,Cochabamba,Electrónica,Laptop Vértice 14,2,4982.5,Lucía Fernández
+2026-03-07,La Paz,Librería,Cuaderno universitario,14,18.0,Diego Villca
+2026-03-07,Santa Cruz,Librería,Calculadora científica,4,134.5,Carla Suárez
+2026-03-07,Santa Cruz,Electrónica,Monitor Nítido 27,1,1768.5,Carla Suárez
+2026-03-07,Santa Cruz,Electrónica,Laptop Vértice 14,1,5178.5,Carla Suárez
+2026-03-08,Cochabamba,Hogar,Licuadora Turbo,3,459.0,Marco Rocha
+2026-03-08,La Paz,Hogar,Licuadora Turbo,3,457.5,Jorge Mamani
+2026-03-08,La Paz,Electrónica,Laptop Vértice 14,1,4946.5,Rosa Quispe
+2026-03-08,La Paz,Librería,Cuaderno universitario,14,17.5,Rosa Quispe
+2026-03-08,Santa Cruz,Electrónica,Audífonos Pulso,3,317.5,Luis Justiniano
+2026-03-08,Santa Cruz,Ropa,Chamarra de plumas,1,698.5,Ana Rojas
+2026-03-09,Cochabamba,Electrónica,Laptop Vértice 14,2,5172.0,Lucía Fernández
+2026-03-09,La Paz,Librería,Calculadora científica,1,134.0,Jorge Mamani
+2026-03-09,La Paz,Ropa,Zapatillas Trekking,4,551.5,Rosa Quispe
+2026-03-09,Santa Cruz,Electrónica,Monitor Nítido 27,1,1793.0,Carla Suárez
+2026-03-09,Santa Cruz,Hogar,Juego de sartenes,1,389.0,Luis Justiniano
+2026-03-09,Santa Cruz,Electrónica,Laptop Vértice 14,2,4964.0,Ana Rojas
+2026-03-09,Santa Cruz,Librería,Cuaderno universitario,8,17.5,Luis Justiniano
+2026-03-09,Santa Cruz,Hogar,Juego de sartenes,4,378.5,Carla Suárez
+2026-03-09,Tarija,Hogar,Cafetera Andina,4,631.0,Sofía Aramayo
+2026-03-09,Tarija,Hogar,Licuadora Turbo,1,465.0,Sofía Aramayo
+2026-03-10,La Paz,Hogar,Licuadora Turbo,3,460.5,Diego Villca
+2026-03-10,Santa Cruz,Electrónica,Audífonos Pulso,4,312.5,Luis Justiniano
+2026-03-10,Santa Cruz,Hogar,Cafetera Andina,2,648.0,Luis Justiniano
+2026-03-10,Santa Cruz,Hogar,Juego de sartenes,2,381.5,Ana Rojas
+2026-03-10,Santa Cruz,Librería,Mochila escolar,1,208.0,Ana Rojas
+2026-03-10,Tarija,Hogar,Cafetera Andina,1,645.0,Sofía Aramayo
+2026-03-10,Tarija,Electrónica,Monitor Nítido 27,1,1849.5,Pablo Vaca
+2026-03-10,Tarija,Ropa,Chamarra de plumas,1,709.5,Sofía Aramayo
+2026-03-11,Cochabamba,Ropa,Chamarra de plumas,2,710.0,Lucía Fernández
+2026-03-11,Cochabamba,Ropa,Polera de algodón,13,91.5,Lucía Fernández
+2026-03-11,Cochabamba,Librería,Cuaderno universitario,14,18.0,Marco Rocha
+2026-03-11,La Paz,Librería,Mochila escolar,4,209.5,Diego Villca
+2026-03-11,La Paz,Electrónica,Monitor Nítido 27,1,1792.0,Diego Villca
+2026-03-11,La Paz,Hogar,Cafetera Andina,4,645.5,Jorge Mamani
+2026-03-11,Santa Cruz,Librería,Cuaderno universitario,5,17.5,Carla Suárez
+2026-03-11,Tarija,Electrónica,Monitor Nítido 27,1,1846.0,Sofía Aramayo
+2026-03-11,Tarija,Ropa,Zapatillas Trekking,4,537.5,Sofía Aramayo
+2026-03-11,Tarija,Ropa,Polera de algodón,4,92.5,Sofía Aramayo
+2026-03-11,Tarija,Librería,Calculadora científica,4,136.0,Sofía Aramayo
+2026-03-11,Tarija,Electrónica,Audífonos Pulso,2,317.0,Pablo Vaca
+2026-03-11,Tarija,Ropa,Chamarra de plumas,2,706.0,Sofía Aramayo
+2026-03-12,La Paz,Ropa,Zapatillas Trekking,2,556.0,Diego Villca
+2026-03-12,Santa Cruz,Electrónica,Audífonos Pulso,1,310.0,Luis Justiniano
+2026-03-13,Cochabamba,Electrónica,Laptop Vértice 14,1,5187.0,Marco Rocha
+2026-03-13,La Paz,Hogar,Juego de sartenes,4,385.0,Rosa Quispe
+2026-03-13,La Paz,Electrónica,Monitor Nítido 27,2,1832.0,Jorge Mamani
+2026-03-13,Santa Cruz,Librería,Calculadora científica,2,134.5,Carla Suárez
+2026-03-13,Santa Cruz,Hogar,Cafetera Andina,2,646.0,Ana Rojas
+2026-03-13,Santa Cruz,Librería,Calculadora científica,1,133.5,Ana Rojas
+2026-03-13,Santa Cruz,Librería,Mochila escolar,4,206.0,Luis Justiniano
+2026-03-13,Tarija,Librería,Mochila escolar,3,202.0,Pablo Vaca
+2026-03-14,Cochabamba,Hogar,Cafetera Andina,2,637.5,Marco Rocha
+2026-03-14,La Paz,Librería,Calculadora científica,4,135.0,Rosa Quispe
+2026-03-14,Santa Cruz,Electrónica,Monitor Nítido 27,2,1778.5,Carla Suárez
+2026-03-14,Santa Cruz,Hogar,Cafetera Andina,4,624.5,Luis Justiniano
+2026-03-14,Tarija,Electrónica,Laptop Vértice 14,1,5165.0,Pablo Vaca
+2026-03-14,Tarija,Electrónica,Laptop Vértice 14,2,5136.0,Pablo Vaca
+2026-03-15,Cochabamba,Electrónica,Monitor Nítido 27,1,1801.0,Lucía Fernández
+2026-03-15,Cochabamba,Hogar,Licuadora Turbo,2,469.0,Marco Rocha
+2026-03-15,La Paz,Electrónica,Laptop Vértice 14,1,5013.0,Jorge Mamani
+2026-03-15,La Paz,Librería,Cuaderno universitario,15,17.5,Diego Villca
+2026-03-15,La Paz,Hogar,Licuadora Turbo,4,464.0,Jorge Mamani
+2026-03-15,Santa Cruz,Ropa,Chamarra de plumas,1,689.5,Ana Rojas
+2026-03-15,Santa Cruz,Hogar,Licuadora Turbo,1,460.5,Ana Rojas
+2026-03-15,Santa Cruz,Librería,Cuaderno universitario,13,17.5,Luis Justiniano
+2026-03-15,Santa Cruz,Ropa,Chamarra de plumas,4,707.0,Luis Justiniano
+2026-03-15,Santa Cruz,Librería,Mochila escolar,4,208.5,Carla Suárez
+2026-03-16,La Paz,Electrónica,Monitor Nítido 27,2,1795.5,Jorge Mamani
+2026-03-16,Santa Cruz,Hogar,Cafetera Andina,2,619.0,Carla Suárez
+2026-03-16,Santa Cruz,Ropa,Zapatillas Trekking,2,540.5,Ana Rojas
+2026-03-16,Santa Cruz,Ropa,Chamarra de plumas,4,709.5,Ana Rojas
+2026-03-16,Tarija,Electrónica,Audífonos Pulso,1,306.0,Sofía Aramayo
+2026-03-17,Cochabamba,Librería,Calculadora científica,3,137.0,Lucía Fernández
+2026-03-17,La Paz,Hogar,Licuadora Turbo,1,465.0,Jorge Mamani
+2026-03-17,Santa Cruz,Ropa,Polera de algodón,19,91.0,Carla Suárez
+2026-03-17,Tarija,Ropa,Chamarra de plumas,2,706.5,Sofía Aramayo
+2026-03-17,Tarija,Hogar,Cafetera Andina,3,648.0,Sofía Aramayo
+2026-03-18,Cochabamba,Ropa,Polera de algodón,16,93.0,Lucía Fernández
+2026-03-18,Cochabamba,Electrónica,Monitor Nítido 27,1,1778.5,Marco Rocha
+2026-03-18,Cochabamba,Hogar,Licuadora Turbo,3,478.5,Lucía Fernández
+2026-03-18,La Paz,Electrónica,Laptop Vértice 14,1,5000.5,Jorge Mamani
+2026-03-18,Santa Cruz,Ropa,Polera de algodón,6,92.0,Carla Suárez
+2026-03-18,Santa Cruz,Librería,Cuaderno universitario,16,17.5,Carla Suárez
+2026-03-18,Santa Cruz,Hogar,Juego de sartenes,1,376.0,Luis Justiniano
+2026-03-18,Tarija,Hogar,Licuadora Turbo,2,466.5,Pablo Vaca
+2026-03-19,Cochabamba,Hogar,Juego de sartenes,4,387.5,Lucía Fernández
+2026-03-19,Cochabamba,Electrónica,Laptop Vértice 14,2,5001.0,Marco Rocha
+2026-03-19,Cochabamba,Hogar,Juego de sartenes,3,387.0,Marco Rocha
+2026-03-19,La Paz,Hogar,Juego de sartenes,3,383.0,Jorge Mamani
+2026-03-19,La Paz,Librería,Calculadora científica,3,135.0,Diego Villca
+2026-03-19,La Paz,Ropa,Polera de algodón,13,95.0,Jorge Mamani
+2026-03-19,La Paz,Librería,Calculadora científica,2,139.5,Rosa Quispe
+2026-03-19,La Paz,Librería,Calculadora científica,3,138.5,Jorge Mamani
+2026-03-19,La Paz,Electrónica,Laptop Vértice 14,2,5132.5,Jorge Mamani
+2026-03-19,Santa Cruz,Hogar,Licuadora Turbo,1,466.0,Ana Rojas
+2026-03-20,La Paz,Electrónica,Monitor Nítido 27,1,1776.5,Jorge Mamani
+2026-03-20,La Paz,Librería,Cuaderno universitario,10,18.0,Jorge Mamani
+2026-03-20,La Paz,Hogar,Cafetera Andina,4,627.5,Rosa Quispe
+2026-03-20,Santa Cruz,Hogar,Licuadora Turbo,3,475.0,Carla Suárez
+2026-03-20,Santa Cruz,Electrónica,Audífonos Pulso,1,316.0,Ana Rojas
+2026-03-20,Santa Cruz,Ropa,Chamarra de plumas,2,708.0,Luis Justiniano
+2026-03-20,Santa Cruz,Hogar,Juego de sartenes,1,381.5,Luis Justiniano
+2026-03-21,Cochabamba,Hogar,Juego de sartenes,1,383.5,Lucía Fernández
+2026-03-21,Cochabamba,Hogar,Cafetera Andina,4,630.5,Lucía Fernández
+2026-03-21,Cochabamba,Hogar,Licuadora Turbo,3,471.5,Lucía Fernández
+2026-03-21,La Paz,Librería,Cuaderno universitario,2,17.5,Diego Villca
+2026-03-21,La Paz,Hogar,Cafetera Andina,2,618.0,Rosa Quispe
+2026-03-21,La Paz,Hogar,Licuadora Turbo,4,460.0,Rosa Quispe
+2026-03-21,Santa Cruz,Hogar,Juego de sartenes,3,389.0,Luis Justiniano
+2026-03-22,La Paz,Hogar,Juego de sartenes,2,373.5,Jorge Mamani
+2026-03-22,Santa Cruz,Ropa,Polera de algodón,6,90.5,Ana Rojas
+2026-03-22,Santa Cruz,Electrónica,Audífonos Pulso,4,310.0,Ana Rojas
+2026-03-22,Tarija,Hogar,Licuadora Turbo,1,477.5,Pablo Vaca
+2026-03-22,Tarija,Hogar,Cafetera Andina,1,629.0,Sofía Aramayo
+2026-03-23,La Paz,Librería,Mochila escolar,3,210.0,Diego Villca
+2026-03-23,La Paz,Ropa,Polera de algodón,11,94.0,Jorge Mamani
+2026-03-23,La Paz,Ropa,Chamarra de plumas,2,707.0,Diego Villca
+2026-03-23,Santa Cruz,Librería,Cuaderno universitario,18,17.5,Luis Justiniano
+2026-03-23,Santa Cruz,Electrónica,Laptop Vértice 14,2,5166.5,Carla Suárez
+2026-03-23,Santa Cruz,Electrónica,Monitor Nítido 27,1,1805.5,Ana Rojas
+2026-03-23,Tarija,Librería,Calculadora científica,3,136.5,Pablo Vaca
+2026-03-24,Cochabamba,Hogar,Licuadora Turbo,3,466.5,Lucía Fernández
+2026-03-24,Cochabamba,Electrónica,Laptop Vértice 14,1,5021.5,Marco Rocha
+2026-03-24,La Paz,Electrónica,Laptop Vértice 14,1,5166.5,Jorge Mamani
+2026-03-24,La Paz,Hogar,Licuadora Turbo,1,469.0,Rosa Quispe
+2026-03-24,La Paz,Ropa,Polera de algodón,16,93.0,Jorge Mamani
+2026-03-24,La Paz,Ropa,Chamarra de plumas,4,701.5,Jorge Mamani
+2026-03-24,La Paz,Electrónica,Monitor Nítido 27,1,1806.0,Rosa Quispe
+2026-03-24,Santa Cruz,Ropa,Chamarra de plumas,3,709.0,Luis Justiniano
+2026-03-25,Cochabamba,Ropa,Zapatillas Trekking,1,543.0,Lucía Fernández
+2026-03-25,Cochabamba,Ropa,Chamarra de plumas,1,687.0,Lucía Fernández
+2026-03-25,Cochabamba,Ropa,Zapatillas Trekking,2,559.5,Lucía Fernández
+2026-03-25,La Paz,Electrónica,Laptop Vértice 14,2,5110.0,Diego Villca
+2026-03-25,La Paz,Librería,Calculadora científica,1,135.0,Rosa Quispe
+2026-03-25,La Paz,Ropa,Chamarra de plumas,4,697.0,Rosa Quispe
+2026-03-25,Santa Cruz,Electrónica,Monitor Nítido 27,1,1771.0,Carla Suárez
+2026-03-25,Santa Cruz,Hogar,Licuadora Turbo,4,464.0,Ana Rojas
+2026-03-25,Santa Cruz,Librería,Cuaderno universitario,20,17.0,Ana Rojas
+2026-03-25,Tarija,Hogar,Licuadora Turbo,2,473.5,Sofía Aramayo
+2026-03-25,Tarija,Ropa,Chamarra de plumas,1,717.0,Pablo Vaca
+2026-03-26,Cochabamba,Hogar,Juego de sartenes,2,383.5,Lucía Fernández
+2026-03-26,Cochabamba,Electrónica,Monitor Nítido 27,2,1811.0,Lucía Fernández
+2026-03-26,Cochabamba,Librería,Cuaderno universitario,6,17.5,Lucía Fernández
+2026-03-26,Cochabamba,Electrónica,Monitor Nítido 27,2,1813.0,Marco Rocha
+2026-03-26,Cochabamba,Electrónica,Laptop Vértice 14,1,4968.5,Marco Rocha
+2026-03-26,La Paz,Hogar,Licuadora Turbo,3,466.0,Diego Villca
+2026-03-26,La Paz,Hogar,Juego de sartenes,4,382.0,Diego Villca
+2026-03-26,Santa Cruz,Electrónica,Laptop Vértice 14,1,5119.0,Ana Rojas
+2026-03-26,Santa Cruz,Electrónica,Audífonos Pulso,4,304.5,Ana Rojas
+2026-03-26,Santa Cruz,Librería,Calculadora científica,3,133.0,Carla Suárez
+2026-03-26,Santa Cruz,Hogar,Licuadora Turbo,1,468.0,Carla Suárez
+2026-03-26,Santa Cruz,Librería,Mochila escolar,2,202.5,Carla Suárez
+2026-03-27,Cochabamba,Electrónica,Laptop Vértice 14,2,5001.5,Marco Rocha
+2026-03-27,Cochabamba,Electrónica,Monitor Nítido 27,2,1845.0,Marco Rocha
+2026-03-27,La Paz,Librería,Mochila escolar,2,199.5,Jorge Mamani
+2026-03-27,Santa Cruz,Ropa,Chamarra de plumas,2,693.0,Ana Rojas
+2026-03-27,Santa Cruz,Hogar,Licuadora Turbo,4,476.0,Carla Suárez
+2026-03-27,Tarija,Electrónica,Laptop Vértice 14,2,4967.0,Sofía Aramayo
+2026-03-28,Cochabamba,Hogar,Licuadora Turbo,1,464.5,Marco Rocha
+2026-03-28,Cochabamba,Ropa,Chamarra de plumas,1,717.0,Marco Rocha
+2026-03-28,La Paz,Hogar,Juego de sartenes,4,377.0,Rosa Quispe
+2026-03-28,La Paz,Hogar,Juego de sartenes,3,379.5,Rosa Quispe
+2026-03-28,La Paz,Electrónica,Monitor Nítido 27,1,1820.0,Rosa Quispe
+2026-03-28,Santa Cruz,Hogar,Juego de sartenes,1,382.5,Ana Rojas
+2026-03-28,Santa Cruz,Hogar,Juego de sartenes,2,385.0,Luis Justiniano
+2026-03-28,Santa Cruz,Ropa,Zapatillas Trekking,3,547.0,Luis Justiniano
+2026-03-28,Santa Cruz,Electrónica,Audífonos Pulso,2,318.0,Carla Suárez
+2026-03-28,Santa Cruz,Electrónica,Monitor Nítido 27,1,1779.5,Carla Suárez
+2026-03-28,Tarija,Librería,Calculadora científica,3,138.0,Sofía Aramayo
+2026-03-28,Tarija,Ropa,Chamarra de plumas,1,696.0,Sofía Aramayo
+2026-03-29,Cochabamba,Electrónica,Audífonos Pulso,3,310.5,Marco Rocha
+2026-03-29,Cochabamba,Ropa,Chamarra de plumas,2,705.5,Lucía Fernández
+2026-03-29,Cochabamba,Ropa,Chamarra de plumas,2,717.0,Marco Rocha
+2026-03-29,Cochabamba,Hogar,Cafetera Andina,2,635.5,Marco Rocha
+2026-03-29,Cochabamba,Librería,Cuaderno universitario,12,17.5,Lucía Fernández
+2026-03-29,La Paz,Librería,Cuaderno universitario,13,17.5,Jorge Mamani
+2026-03-29,La Paz,Librería,Mochila escolar,4,209.0,Jorge Mamani
+2026-03-29,Santa Cruz,Hogar,Cafetera Andina,3,640.0,Carla Suárez
+2026-03-29,Santa Cruz,Electrónica,Laptop Vértice 14,2,5190.0,Carla Suárez
+2026-03-29,Tarija,Librería,Mochila escolar,1,210.0,Sofía Aramayo
+2026-03-30,La Paz,Hogar,Licuadora Turbo,3,480.0,Rosa Quispe
+2026-03-30,La Paz,Librería,Mochila escolar,2,207.5,Rosa Quispe
+2026-03-30,Santa Cruz,Ropa,Polera de algodón,6,90.5,Ana Rojas
+2026-03-30,Santa Cruz,Ropa,Zapatillas Trekking,3,538.0,Carla Suárez
+2026-03-30,Tarija,Librería,Calculadora científica,2,137.5,Sofía Aramayo
+2026-03-31,Cochabamba,Hogar,Cafetera Andina,2,648.5,Lucía Fernández
+2026-03-31,La Paz,Electrónica,Audífonos Pulso,3,313.0,Rosa Quispe
+2026-03-31,La Paz,Librería,Mochila escolar,2,206.0,Rosa Quispe
+2026-03-31,La Paz,Electrónica,Monitor Nítido 27,1,1773.5,Rosa Quispe
+2026-03-31,Santa Cruz,Ropa,Chamarra de plumas,4,717.5,Luis Justiniano
+2026-03-31,Santa Cruz,Hogar,Juego de sartenes,4,372.5,Carla Suárez
+2026-03-31,Tarija,Librería,Mochila escolar,2,200.5,Pablo Vaca
+2026-03-31,Tarija,Hogar,Juego de sartenes,4,385.5,Sofía Aramayo
+2026-04-01,Cochabamba,Librería,Calculadora científica,3,137.5,Marco Rocha
+2026-04-01,Cochabamba,Librería,Calculadora científica,-2,137.5,Marco Rocha
+2026-04-01,La Paz,Electrónica,Laptop Vértice 14,1,4946.0,Rosa Quispe
+2026-04-01,La Paz,Electrónica,Laptop Vértice 14,1,5049.0,Diego Villca
+2026-04-01,Santa Cruz,Hogar,Cafetera Andina,4,646.0,Carla Suárez
+2026-04-01,Santa Cruz,Ropa,Polera de algodón,17,90.5,Carla Suárez
+2026-04-01,Santa Cruz,Librería,Mochila escolar,4,201.0,Ana Rojas
+2026-04-01,Santa Cruz,Hogar,Juego de sartenes,1,379.5,Luis Justiniano
+2026-04-01,Santa Cruz,Hogar,Juego de sartenes,2,387.0,Luis Justiniano
+2026-04-01,Santa Cruz,Ropa,Polera de algodón,14,95.0,Luis Justiniano
+2026-04-02,Cochabamba,Electrónica,Monitor Nítido 27,2,1793.0,Marco Rocha
+2026-04-02,La Paz,Electrónica,Laptop Vértice 14,2,5145.5,Diego Villca
+2026-04-02,La Paz,Librería,Mochila escolar,1,200.0,Jorge Mamani
+2026-04-02,La Paz,Hogar,Cafetera Andina,3,621.5,Diego Villca
+2026-04-02,La Paz,Hogar,Licuadora Turbo,1,478.0,Diego Villca
+2026-04-02,La Paz,Librería,Mochila escolar,4,200.0,Jorge Mamani
+2026-04-02,Santa Cruz,Hogar,Cafetera Andina,1,618.0,Luis Justiniano
+2026-04-02,Santa Cruz,Hogar,Licuadora Turbo,4,469.5,Luis Justiniano
+2026-04-03,Cochabamba,Electrónica,Audífonos Pulso,4,312.5,Lucía Fernández
+2026-04-03,Cochabamba,Ropa,Chamarra de plumas,2,692.5,Marco Rocha
+2026-04-03,Cochabamba,Electrónica,Monitor Nítido 27,1,1792.5,Marco Rocha
+2026-04-03,Cochabamba,Electrónica,Monitor Nítido 27,2,1781.5,Marco Rocha
+2026-04-03,La Paz,Librería,Mochila escolar,1,206.0,Jorge Mamani
+2026-04-03,La Paz,Hogar,Juego de sartenes,4,387.0,Diego Villca
+2026-04-03,Santa Cruz,Electrónica,Laptop Vértice 14,2,5105.5,Carla Suárez
+2026-04-03,Santa Cruz,Hogar,Licuadora Turbo,1,461.0,Carla Suárez
+2026-04-04,Cochabamba,Ropa,Polera de algodón,15,91.0,Marco Rocha
+2026-04-04,Cochabamba,Electrónica,Monitor Nítido 27,1,1843.0,Marco Rocha
+2026-04-04,Cochabamba,Hogar,Cafetera Andina,3,645.5,Marco Rocha
+2026-04-04,La Paz,Electrónica,Laptop Vértice 14,2,5155.5,Rosa Quispe
+2026-04-04,Santa Cruz,Electrónica,Laptop Vértice 14,2,4988.5,Carla Suárez
+2026-04-04,Santa Cruz,Electrónica,Monitor Nítido 27,2,1763.0,Carla Suárez
+2026-04-04,Tarija,Ropa,Polera de algodón,4,93.0,Sofía Aramayo
+2026-04-04,Tarija,Hogar,Licuadora Turbo,3,475.0,Sofía Aramayo
+2026-04-04,Tarija,Ropa,Zapatillas Trekking,4,556.5,Sofía Aramayo
+2026-04-05,Cochabamba,Electrónica,Laptop Vértice 14,1,5095.0,Marco Rocha
+2026-04-05,Cochabamba,Ropa,Polera de algodón,8,91.0,Lucía Fernández
+2026-04-05,Cochabamba,Hogar,Juego de sartenes,1,390.0,Lucía Fernández
+2026-04-05,Cochabamba,Hogar,Juego de sartenes,1,380.5,Marco Rocha
+2026-04-05,La Paz,Electrónica,Monitor Nítido 27,1,1770.5,Diego Villca
+2026-04-05,La Paz,Ropa,Polera de algodón,19,92.5,Rosa Quispe
+2026-04-05,La Paz,Electrónica,Monitor Nítido 27,1,1827.5,Rosa Quispe
+2026-04-05,La Paz,Librería,Calculadora científica,2,138.0,Diego Villca
+2026-04-05,Santa Cruz,Librería,Mochila escolar,2,200.5,Ana Rojas
+2026-04-05,Santa Cruz,Librería,Calculadora científica,2,133.5,Luis Justiniano
+2026-04-05,Santa Cruz,Librería,Calculadora científica,3,137.5,Luis Justiniano
+2026-04-05,Tarija,Electrónica,Audífonos Pulso,3,313.5,Pablo Vaca
+2026-04-06,Cochabamba,Librería,Calculadora científica,3,135.5,Marco Rocha
+2026-04-06,Cochabamba,Electrónica,Monitor Nítido 27,1,1794.0,Lucía Fernández
+2026-04-06,La Paz,Librería,Cuaderno universitario,12,17.5,Jorge Mamani
+2026-04-06,Santa Cruz,Ropa,Zapatillas Trekking,1,548.0,Luis Justiniano
+2026-04-06,Santa Cruz,Electrónica,Laptop Vértice 14,1,5090.5,Carla Suárez
+2026-04-06,Santa Cruz,Electrónica,Audífonos Pulso,2,312.5,Luis Justiniano
+2026-04-07,Cochabamba,Hogar,Cafetera Andina,4,636.0,Marco Rocha
+2026-04-07,Cochabamba,Hogar,Cafetera Andina,2,646.0,Marco Rocha
+2026-04-07,La Paz,Ropa,Polera de algodón,13,93.0,Jorge Mamani
+2026-04-07,Santa Cruz,Hogar,Cafetera Andina,4,646.0,Carla Suárez
+2026-04-07,Santa Cruz,Hogar,Juego de sartenes,1,376.5,Carla Suárez
+2026-04-07,Santa Cruz,Librería,Mochila escolar,2,208.5,Luis Justiniano
+2026-04-07,Santa Cruz,Ropa,Chamarra de plumas,4,710.0,Carla Suárez
+2026-04-07,Santa Cruz,Ropa,Polera de algodón,14,91.0,Carla Suárez
+2026-04-07,Santa Cruz,Hogar,Cafetera Andina,3,624.5,Ana Rojas
+2026-04-07,Santa Cruz,Ropa,Zapatillas Trekking,4,540.0,Carla Suárez
+2026-04-07,Tarija,Librería,Mochila escolar,1,203.5,Sofía Aramayo
+2026-04-07,Tarija,Librería,Cuaderno universitario,18,18.0,Pablo Vaca
+2026-04-08,Cochabamba,Librería,Calculadora científica,2,138.5,Marco Rocha
+2026-04-08,Cochabamba,Ropa,Polera de algodón,2,95.0,Lucía Fernández
+2026-04-08,Cochabamba,Electrónica,Audífonos Pulso,1,316.5,Marco Rocha
+2026-04-08,La Paz,Hogar,Licuadora Turbo,3,464.5,Jorge Mamani
+2026-04-08,La Paz,Librería,Mochila escolar,1,209.5,Rosa Quispe
+2026-04-08,Santa Cruz,Hogar,Cafetera Andina,4,623.0,Luis Justiniano
+2026-04-08,Santa Cruz,Librería,Calculadora científica,2,139.5,Ana Rojas
+2026-04-08,Santa Cruz,Electrónica,Audífonos Pulso,2,304.5,Luis Justiniano
+2026-04-08,Santa Cruz,Ropa,Chamarra de plumas,2,708.5,Carla Suárez
+2026-04-08,Tarija,Hogar,Licuadora Turbo,4,479.5,Pablo Vaca
+2026-04-08,Tarija,Hogar,Licuadora Turbo,3,457.5,Sofía Aramayo
+2026-04-09,Cochabamba,Electrónica,Laptop Vértice 14,2,5097.0,Marco Rocha
+2026-04-09,Cochabamba,Electrónica,Monitor Nítido 27,1,1836.5,Lucía Fernández
+2026-04-09,La Paz,Librería,Calculadora científica,1,138.0,Rosa Quispe
+2026-04-09,La Paz,Hogar,Cafetera Andina,4,620.0,Rosa Quispe
+2026-04-09,La Paz,Ropa,Zapatillas Trekking,2,542.0,Rosa Quispe
+2026-04-09,La Paz,Hogar,Juego de sartenes,1,372.0,Rosa Quispe
+2026-04-09,La Paz,Ropa,Polera de algodón,16,94.5,Diego Villca
+2026-04-09,Santa Cruz,Hogar,Cafetera Andina,2,631.5,Carla Suárez
+2026-04-09,Santa Cruz,Librería,Calculadora científica,3,134.0,Carla Suárez
+2026-04-09,Santa Cruz,Ropa,Polera de algodón,3,92.0,Luis Justiniano
+2026-04-09,Santa Cruz,Hogar,Cafetera Andina,3,642.5,Luis Justiniano
+2026-04-09,Tarija,Ropa,Chamarra de plumas,1,699.0,Pablo Vaca
+2026-04-09,Tarija,Ropa,Polera de algodón,4,92.5,Pablo Vaca
+2026-04-09,Tarija,Hogar,Juego de sartenes,1,378.0,Pablo Vaca
+2026-04-09,Tarija,Hogar,Licuadora Turbo,3,470.5,Pablo Vaca
+2026-04-09,Tarija,Electrónica,Laptop Vértice 14,2,5052.5,Pablo Vaca
+2026-04-10,Cochabamba,Electrónica,Audífonos Pulso,4,306.0,Marco Rocha
+2026-04-10,Cochabamba,Hogar,Juego de sartenes,2,374.5,Marco Rocha
+2026-04-10,La Paz,Ropa,Polera de algodón,17,90.5,Rosa Quispe
+2026-04-10,La Paz,Hogar,Licuadora Turbo,1,479.5,Jorge Mamani
+2026-04-10,La Paz,Hogar,Cafetera Andina,4,641.5,Diego Villca
+2026-04-10,Santa Cruz,Hogar,Cafetera Andina,3,631.0,Carla Suárez
+2026-04-10,Santa Cruz,Ropa,Zapatillas Trekking,3,533.5,Carla Suárez
+2026-04-10,Santa Cruz,Librería,Calculadora científica,4,137.0,Ana Rojas
+2026-04-10,Santa Cruz,Hogar,Juego de sartenes,1,372.0,Luis Justiniano
+2026-04-10,Santa Cruz,Librería,Cuaderno universitario,2,18.0,Carla Suárez
+2026-04-10,Santa Cruz,Hogar,Licuadora Turbo,2,464.0,Carla Suárez
+2026-04-11,Cochabamba,Librería,Mochila escolar,2,209.5,Lucía Fernández
+2026-04-11,La Paz,Electrónica,Audífonos Pulso,1,307.0,Rosa Quispe
+2026-04-11,La Paz,Hogar,Licuadora Turbo,4,467.5,Jorge Mamani
+2026-04-11,La Paz,Hogar,Licuadora Turbo,4,463.5,Jorge Mamani
+2026-04-11,La Paz,Ropa,Polera de algodón,16,92.5,Rosa Quispe
+2026-04-11,Santa Cruz,Librería,Cuaderno universitario,9,18.0,Luis Justiniano
+2026-04-11,Tarija,Librería,Cuaderno universitario,7,17.5,Sofía Aramayo
+2026-04-12,Cochabamba,Ropa,Zapatillas Trekking,3,542.0,Lucía Fernández
+2026-04-12,La Paz,Ropa,Zapatillas Trekking,4,556.5,Jorge Mamani
+2026-04-12,La Paz,Electrónica,Laptop Vértice 14,2,4978.5,Diego Villca
+2026-04-12,La Paz,Electrónica,Laptop Vértice 14,1,4958.5,Diego Villca
+2026-04-12,Santa Cruz,Electrónica,Monitor Nítido 27,2,1848.5,Luis Justiniano
+2026-04-13,Cochabamba,Electrónica,Monitor Nítido 27,1,1828.0,Lucía Fernández
+2026-04-13,Cochabamba,Hogar,Cafetera Andina,3,640.5,Lucía Fernández
+2026-04-13,La Paz,Hogar,Juego de sartenes,3,370.5,Diego Villca
+2026-04-13,La Paz,Librería,Calculadora científica,1,135.5,Jorge Mamani
+2026-04-13,Santa Cruz,Electrónica,Audífonos Pulso,1,317.5,Ana Rojas
+2026-04-13,Tarija,Electrónica,Audífonos Pulso,4,311.0,Pablo Vaca
+2026-04-14,Cochabamba,Librería,Calculadora científica,2,137.0,Lucía Fernández
+2026-04-14,Cochabamba,Hogar,Cafetera Andina,4,639.0,Marco Rocha
+2026-04-14,Cochabamba,Hogar,Cafetera Andina,4,625.0,Marco Rocha
+2026-04-14,La Paz,Electrónica,Audífonos Pulso,4,305.0,Rosa Quispe
+2026-04-14,La Paz,Ropa,Zapatillas Trekking,3,547.0,Diego Villca
+2026-04-14,La Paz,Ropa,Polera de algodón,10,90.5,Diego Villca
+2026-04-14,Tarija,Ropa,Polera de algodón,5,95.0,Pablo Vaca
+2026-04-14,Tarija,Librería,Cuaderno universitario,16,17.5,Sofía Aramayo
+2026-04-15,La Paz,Librería,Mochila escolar,3,203.0,Jorge Mamani
+2026-04-15,Santa Cruz,Electrónica,Audífonos Pulso,1,312.0,Luis Justiniano
+2026-04-15,Santa Cruz,Librería,Calculadora científica,2,139.0,Ana Rojas
+2026-04-15,Santa Cruz,Hogar,Cafetera Andina,2,630.5,Carla Suárez
+2026-04-16,Cochabamba,Librería,Cuaderno universitario,17,17.0,Marco Rocha
+2026-04-16,Cochabamba,Hogar,Licuadora Turbo,2,473.5,Marco Rocha
+2026-04-16,Cochabamba,Ropa,Chamarra de plumas,4,711.0,Marco Rocha
+2026-04-16,Cochabamba,Hogar,Cafetera Andina,1,633.5,Lucía Fernández
+2026-04-16,La Paz,Electrónica,Audífonos Pulso,2,314.5,Jorge Mamani
+2026-04-16,La Paz,Librería,Cuaderno universitario,19,17.5,Jorge Mamani
+2026-04-16,La Paz,Librería,Calculadora científica,4,133.5,Diego Villca
+2026-04-16,La Paz,Hogar,Licuadora Turbo,2,474.5,Rosa Quispe
+2026-04-16,La Paz,Electrónica,Monitor Nítido 27,1,1798.0,Jorge Mamani
+2026-04-16,La Paz,Electrónica,Monitor Nítido 27,2,1764.0,Diego Villca
+2026-04-16,La Paz,Librería,Calculadora científica,-2,133.5,Diego Villca
+2026-04-16,Santa Cruz,Hogar,Licuadora Turbo,4,464.0,Carla Suárez
+2026-04-16,Santa Cruz,Electrónica,Monitor Nítido 27,2,1790.5,Carla Suárez
+2026-04-16,Santa Cruz,Ropa,Zapatillas Trekking,2,551.5,Luis Justiniano
+2026-04-16,Tarija,Librería,Calculadora científica,2,138.0,Pablo Vaca
+2026-04-16,Tarija,Hogar,Juego de sartenes,4,385.0,Pablo Vaca
+2026-04-17,Cochabamba,Electrónica,Audífonos Pulso,4,308.5,Lucía Fernández
+2026-04-17,Santa Cruz,Librería,Mochila escolar,3,208.5,Ana Rojas
+2026-04-17,Tarija,Hogar,Juego de sartenes,3,387.5,Sofía Aramayo
+2026-04-17,Tarija,Electrónica,Audífonos Pulso,1,316.5,Sofía Aramayo
+2026-04-18,Cochabamba,Electrónica,Audífonos Pulso,1,316.0,Lucía Fernández
+2026-04-18,Cochabamba,Electrónica,Audífonos Pulso,1,319.5,Marco Rocha
+2026-04-18,Cochabamba,Electrónica,Monitor Nítido 27,1,1811.5,Marco Rocha
+2026-04-18,Cochabamba,Hogar,Cafetera Andina,4,648.5,Lucía Fernández
+2026-04-18,Cochabamba,Hogar,Cafetera Andina,3,642.5,Lucía Fernández
+2026-04-18,La Paz,Ropa,Chamarra de plumas,4,690.5,Jorge Mamani
+2026-04-18,Tarija,Hogar,Licuadora Turbo,1,480.0,Sofía Aramayo
+2026-04-18,Tarija,Hogar,Licuadora Turbo,3,476.5,Sofía Aramayo
+2026-04-19,Cochabamba,Hogar,Cafetera Andina,1,622.0,Marco Rocha
+2026-04-19,La Paz,Librería,Calculadora científica,3,134.5,Jorge Mamani
+2026-04-19,La Paz,Librería,Calculadora científica,3,136.0,Jorge Mamani
+2026-04-19,La Paz,Ropa,Zapatillas Trekking,3,537.0,Jorge Mamani
+2026-04-19,La Paz,Hogar,Licuadora Turbo,3,461.0,Rosa Quispe
+2026-04-19,Santa Cruz,Electrónica,Laptop Vértice 14,1,5127.0,Carla Suárez
+2026-04-19,Santa Cruz,Hogar,Juego de sartenes,3,379.5,Carla Suárez
+2026-04-19,Santa Cruz,Librería,Mochila escolar,3,209.5,Luis Justiniano
+2026-04-19,Santa Cruz,Librería,Cuaderno universitario,3,17.5,Ana Rojas
+2026-04-19,Santa Cruz,Electrónica,Laptop Vértice 14,1,5028.5,Ana Rojas
+2026-04-19,Tarija,Ropa,Polera de algodón,16,94.0,Sofía Aramayo
+2026-04-19,Tarija,Hogar,Licuadora Turbo,4,468.0,Sofía Aramayo
+2026-04-20,Cochabamba,Electrónica,Laptop Vértice 14,1,4984.5,Lucía Fernández
+2026-04-20,Cochabamba,Hogar,Cafetera Andina,4,649.0,Marco Rocha
+2026-04-20,Cochabamba,Electrónica,Audífonos Pulso,1,318.5,Marco Rocha
+2026-04-20,La Paz,Electrónica,Monitor Nítido 27,1,1797.5,Rosa Quispe
+2026-04-20,La Paz,Hogar,Juego de sartenes,3,375.0,Rosa Quispe
+2026-04-20,La Paz,Librería,Mochila escolar,1,201.5,Rosa Quispe
+2026-04-21,Cochabamba,Hogar,Licuadora Turbo,3,459.0,Marco Rocha
+2026-04-21,Cochabamba,Librería,Mochila escolar,2,206.0,Marco Rocha
+2026-04-21,Cochabamba,Hogar,Cafetera Andina,3,631.5,Marco Rocha
+2026-04-21,Cochabamba,Electrónica,Monitor Nítido 27,2,1785.5,Lucía Fernández
+2026-04-21,Cochabamba,Hogar,Cafetera Andina,2,638.0,Lucía Fernández
+2026-04-21,La Paz,Ropa,Polera de algodón,14,90.5,Jorge Mamani
+2026-04-21,Santa Cruz,Librería,Cuaderno universitario,8,17.5,Luis Justiniano
+2026-04-21,Santa Cruz,Librería,Cuaderno universitario,20,18.0,Luis Justiniano
+2026-04-21,Santa Cruz,Ropa,Chamarra de plumas,2,713.0,Ana Rojas
+2026-04-21,Santa Cruz,Electrónica,Audífonos Pulso,2,317.0,Ana Rojas
+2026-04-21,Tarija,Librería,Cuaderno universitario,11,17.5,Sofía Aramayo
+2026-04-22,Cochabamba,Librería,Calculadora científica,4,136.5,Lucía Fernández
+2026-04-22,Cochabamba,Ropa,Zapatillas Trekking,4,559.5,Lucía Fernández
+2026-04-22,Cochabamba,Electrónica,Audífonos Pulso,2,306.0,Marco Rocha
+2026-04-22,Cochabamba,Electrónica,Monitor Nítido 27,1,1816.0,Marco Rocha
+2026-04-22,Cochabamba,Hogar,Cafetera Andina,2,648.0,Lucía Fernández
+2026-04-22,La Paz,Hogar,Juego de sartenes,3,382.5,Rosa Quispe
+2026-04-22,Santa Cruz,Ropa,Chamarra de plumas,4,706.0,Carla Suárez
+2026-04-22,Santa Cruz,Librería,Cuaderno universitario,5,17.5,Luis Justiniano
+2026-04-22,Santa Cruz,Electrónica,Monitor Nítido 27,1,1814.0,Ana Rojas
+2026-04-23,Cochabamba,Ropa,Chamarra de plumas,3,692.5,Lucía Fernández
+2026-04-23,Cochabamba,Electrónica,Audífonos Pulso,1,311.5,Lucía Fernández
+2026-04-23,Cochabamba,Hogar,Cafetera Andina,4,623.0,Lucía Fernández
+2026-04-23,La Paz,Hogar,Licuadora Turbo,3,459.0,Jorge Mamani
+2026-04-23,La Paz,Hogar,Licuadora Turbo,2,463.5,Jorge Mamani
+2026-04-23,Santa Cruz,Hogar,Licuadora Turbo,2,478.5,Ana Rojas
+2026-04-23,Tarija,Ropa,Chamarra de plumas,1,697.0,Sofía Aramayo
+2026-04-24,Cochabamba,Electrónica,Monitor Nítido 27,1,1762.0,Marco Rocha
+2026-04-24,Santa Cruz,Ropa,Zapatillas Trekking,1,543.0,Carla Suárez
+2026-04-24,Santa Cruz,Hogar,Juego de sartenes,2,378.5,Luis Justiniano
+2026-04-25,Cochabamba,Electrónica,Audífonos Pulso,3,305.0,Marco Rocha
+2026-04-25,Cochabamba,Ropa,Chamarra de plumas,3,707.5,Lucía Fernández
+2026-04-25,Cochabamba,Hogar,Cafetera Andina,3,621.5,Lucía Fernández
+2026-04-25,La Paz,Ropa,Chamarra de plumas,4,719.0,Diego Villca
+2026-04-25,La Paz,Librería,Calculadora científica,2,137.5,Diego Villca
+2026-04-25,La Paz,Ropa,Chamarra de plumas,3,716.5,Rosa Quispe
+2026-04-25,La Paz,Hogar,Licuadora Turbo,2,476.0,Jorge Mamani
+2026-04-26,Cochabamba,Librería,Calculadora científica,4,133.5,Lucía Fernández
+2026-04-26,Cochabamba,Electrónica,Monitor Nítido 27,2,1760.5,Marco Rocha
+2026-04-26,Cochabamba,Electrónica,Monitor Nítido 27,1,1769.0,Marco Rocha
+2026-04-26,Cochabamba,Hogar,Cafetera Andina,3,627.5,Lucía Fernández
+2026-04-26,Cochabamba,Hogar,Cafetera Andina,3,633.0,Marco Rocha
+2026-04-26,La Paz,Hogar,Cafetera Andina,1,631.0,Jorge Mamani
+2026-04-26,Santa Cruz,Hogar,Licuadora Turbo,1,480.0,Ana Rojas
+2026-04-26,Santa Cruz,Electrónica,Audífonos Pulso,2,317.5,Ana Rojas
+2026-04-26,Santa Cruz,Hogar,Licuadora Turbo,1,467.0,Carla Suárez
+2026-04-26,Santa Cruz,Electrónica,Audífonos Pulso,1,315.5,Carla Suárez
+2026-04-26,Tarija,Ropa,Zapatillas Trekking,3,555.5,Sofía Aramayo
+2026-04-26,Tarija,Librería,Cuaderno universitario,5,18.0,Sofía Aramayo
+2026-04-27,Cochabamba,Hogar,Juego de sartenes,3,378.0,Lucía Fernández
+2026-04-27,Cochabamba,Ropa,Polera de algodón,12,90.5,Marco Rocha
+2026-04-27,Cochabamba,Electrónica,Monitor Nítido 27,2,1846.5,Marco Rocha
+2026-04-27,Cochabamba,Hogar,Cafetera Andina,3,633.5,Marco Rocha
+2026-04-27,Cochabamba,Hogar,Cafetera Andina,2,624.0,Lucía Fernández
+2026-04-27,La Paz,Librería,Cuaderno universitario,8,17.0,Diego Villca
+2026-04-27,Santa Cruz,Hogar,Juego de sartenes,4,381.5,Ana Rojas
+2026-04-27,Tarija,Ropa,Polera de algodón,10,93.0,Sofía Aramayo
+2026-04-28,Cochabamba,Librería,Mochila escolar,4,204.5,Marco Rocha
+2026-04-28,Cochabamba,Librería,Calculadora científica,1,134.0,Marco Rocha
+2026-04-28,Cochabamba,Hogar,Cafetera Andina,3,639.5,Marco Rocha
+2026-04-28,Cochabamba,Electrónica,Laptop Vértice 14,2,5089.0,Lucía Fernández
+2026-04-28,Cochabamba,Ropa,Chamarra de plumas,2,714.5,Lucía Fernández
+2026-04-28,Cochabamba,Hogar,Cafetera Andina,1,636.5,Lucía Fernández
+2026-04-28,La Paz,Hogar,Licuadora Turbo,3,475.0,Diego Villca
+2026-04-28,La Paz,Ropa,Chamarra de plumas,1,690.0,Diego Villca
+2026-04-28,La Paz,Hogar,Cafetera Andina,3,623.5,Rosa Quispe
+2026-04-28,La Paz,Ropa,Chamarra de plumas,1,693.0,Diego Villca
+2026-04-28,La Paz,Ropa,Zapatillas Trekking,3,539.0,Jorge Mamani
+2026-04-28,La Paz,Librería,Mochila escolar,2,206.5,Jorge Mamani
+2026-04-28,Santa Cruz,Hogar,Cafetera Andina,1,641.5,Carla Suárez
+2026-04-28,Santa Cruz,Librería,Mochila escolar,4,204.0,Luis Justiniano
+2026-04-28,Santa Cruz,Electrónica,Audífonos Pulso,3,312.0,Carla Suárez
+2026-04-28,Santa Cruz,Librería,Calculadora científica,2,135.5,Luis Justiniano
+2026-04-29,Cochabamba,Electrónica,Audífonos Pulso,1,307.5,Lucía Fernández
+2026-04-29,Cochabamba,Electrónica,Laptop Vértice 14,2,5055.5,Marco Rocha
+2026-04-29,Cochabamba,Electrónica,Monitor Nítido 27,1,1824.0,Lucía Fernández
+2026-04-29,Cochabamba,Electrónica,Audífonos Pulso,3,312.0,Marco Rocha
+2026-04-29,La Paz,Librería,Cuaderno universitario,3,17.5,Rosa Quispe
+2026-04-29,La Paz,Librería,Calculadora científica,3,139.5,Rosa Quispe
+2026-04-29,Santa Cruz,Hogar,Juego de sartenes,4,378.0,Luis Justiniano
+2026-04-29,Tarija,Electrónica,Monitor Nítido 27,2,1836.5,Sofía Aramayo
+2026-04-30,Cochabamba,Hogar,Cafetera Andina,2,626.0,Marco Rocha
+2026-04-30,Cochabamba,Electrónica,Monitor Nítido 27,2,1764.0,Marco Rocha
+2026-04-30,La Paz,Hogar,Licuadora Turbo,4,477.5,Rosa Quispe
+2026-04-30,Santa Cruz,Librería,Mochila escolar,1,206.5,Carla Suárez
+2026-04-30,Santa Cruz,Hogar,Licuadora Turbo,4,472.5,Carla Suárez
+2026-04-30,Santa Cruz,Electrónica,Audífonos Pulso,1,316.5,Ana Rojas
+2026-04-30,Santa Cruz,Librería,Calculadora científica,2,133.5,Luis Justiniano
+2026-04-30,Tarija,Hogar,Licuadora Turbo,3,464.0,Pablo Vaca
+2026-04-30,Tarija,Electrónica,Laptop Vértice 14,1,5036.0,Pablo Vaca
+2026-04-30,Tarija,Librería,Cuaderno universitario,14,17.5,Pablo Vaca
+2026-05-01,Cochabamba,Electrónica,Monitor Nítido 27,2,1833.0,Marco Rocha
+2026-05-01,Cochabamba,Electrónica,Monitor Nítido 27,1,1839.5,Marco Rocha
+2026-05-01,La Paz,Hogar,Cafetera Andina,1,625.5,Jorge Mamani
+2026-05-01,Santa Cruz,Ropa,Chamarra de plumas,3,719.5,Luis Justiniano
+2026-05-01,Santa Cruz,Electrónica,Monitor Nítido 27,1,1825.0,Carla Suárez
+2026-05-01,Santa Cruz,Ropa,Chamarra de plumas,2,707.0,Luis Justiniano
+2026-05-01,Santa Cruz,Electrónica,Audífonos Pulso,1,305.0,Carla Suárez
+2026-05-01,Tarija,Electrónica,Monitor Nítido 27,1,1804.0,Sofía Aramayo
+2026-05-02,Cochabamba,Librería,Calculadora científica,4,139.0,Marco Rocha
+2026-05-02,Cochabamba,Hogar,Juego de sartenes,2,377.0,Lucía Fernández
+2026-05-02,Cochabamba,Librería,Cuaderno universitario,12,17.5,Lucía Fernández
+2026-05-02,Cochabamba,Hogar,Juego de sartenes,3,372.5,Marco Rocha
+2026-05-02,La Paz,Librería,Calculadora científica,4,133.5,Rosa Quispe
+2026-05-02,La Paz,Ropa,Zapatillas Trekking,1,541.0,Diego Villca
+2026-05-02,Santa Cruz,Hogar,Licuadora Turbo,1,466.0,Carla Suárez
+2026-05-02,Santa Cruz,Librería,Calculadora científica,3,138.0,Ana Rojas
+2026-05-02,Santa Cruz,Hogar,Juego de sartenes,2,384.5,Luis Justiniano
+2026-05-02,Santa Cruz,Librería,Mochila escolar,2,204.0,Luis Justiniano
+2026-05-02,Tarija,Hogar,Cafetera Andina,3,624.0,Pablo Vaca
+2026-05-03,Cochabamba,Librería,Calculadora científica,1,138.5,Lucía Fernández
+2026-05-03,La Paz,Hogar,Juego de sartenes,2,389.5,Diego Villca
+2026-05-03,Santa Cruz,Electrónica,Laptop Vértice 14,2,5123.5,Luis Justiniano
+2026-05-03,Santa Cruz,Hogar,Licuadora Turbo,2,478.0,Ana Rojas
+2026-05-03,Tarija,Electrónica,Monitor Nítido 27,1,1847.0,Sofía Aramayo
+2026-05-04,Cochabamba,Electrónica,Monitor Nítido 27,1,1825.5,Marco Rocha
+2026-05-04,La Paz,Electrónica,Laptop Vértice 14,1,5147.0,Diego Villca
+2026-05-04,La Paz,Hogar,Juego de sartenes,3,387.5,Rosa Quispe
+2026-05-04,La Paz,Librería,Calculadora científica,2,139.5,Jorge Mamani
+2026-05-04,La Paz,Librería,Calculadora científica,3,138.0,Jorge Mamani
+2026-05-04,La Paz,Librería,Cuaderno universitario,2,18.0,Diego Villca
+2026-05-04,Tarija,Hogar,Cafetera Andina,4,639.5,Sofía Aramayo
+2026-05-05,La Paz,Ropa,Zapatillas Trekking,1,552.0,Diego Villca
+2026-05-05,La Paz,Ropa,Polera de algodón,19,90.5,Rosa Quispe
+2026-05-05,La Paz,Electrónica,Monitor Nítido 27,2,1768.5,Diego Villca
+2026-05-05,La Paz,Hogar,Cafetera Andina,4,648.0,Rosa Quispe
+2026-05-06,Cochabamba,Hogar,Juego de sartenes,2,382.5,Marco Rocha
+2026-05-06,Cochabamba,Hogar,Cafetera Andina,1,625.0,Marco Rocha
+2026-05-06,Cochabamba,Ropa,Polera de algodón,6,93.5,Marco Rocha
+2026-05-06,Cochabamba,Hogar,Cafetera Andina,3,634.0,Lucía Fernández
+2026-05-06,Cochabamba,Electrónica,Monitor Nítido 27,1,1845.5,Lucía Fernández
+2026-05-06,Cochabamba,Electrónica,Monitor Nítido 27,1,1785.0,Lucía Fernández
+2026-05-06,Cochabamba,Hogar,Cafetera Andina,2,645.5,Marco Rocha
+2026-05-06,La Paz,Librería,Cuaderno universitario,17,17.0,Diego Villca
+2026-05-06,La Paz,Electrónica,Monitor Nítido 27,2,1766.0,Rosa Quispe
+2026-05-06,La Paz,Electrónica,Audífonos Pulso,2,315.0,Jorge Mamani
+2026-05-06,La Paz,Hogar,Juego de sartenes,4,383.0,Rosa Quispe
+2026-05-06,Santa Cruz,Electrónica,Monitor Nítido 27,2,1848.0,Ana Rojas
+2026-05-06,Santa Cruz,Hogar,Juego de sartenes,3,386.0,Ana Rojas
+2026-05-06,Tarija,Electrónica,Laptop Vértice 14,1,5120.5,Sofía Aramayo
+2026-05-06,Tarija,Ropa,Polera de algodón,6,92.0,Sofía Aramayo
+2026-05-06,Tarija,Electrónica,Laptop Vértice 14,1,5164.5,Sofía Aramayo
+2026-05-07,Cochabamba,Hogar,Cafetera Andina,1,640.5,Marco Rocha
+2026-05-07,La Paz,Electrónica,Audífonos Pulso,4,314.5,Jorge Mamani
+2026-05-07,Santa Cruz,Ropa,Polera de algodón,12,94.0,Ana Rojas
+2026-05-07,Santa Cruz,Librería,Calculadora científica,1,134.5,Ana Rojas
+2026-05-07,Santa Cruz,Electrónica,Audífonos Pulso,4,313.0,Ana Rojas
+2026-05-07,Santa Cruz,Electrónica,Audífonos Pulso,2,308.0,Carla Suárez
+2026-05-07,Tarija,Hogar,Cafetera Andina,3,637.5,Pablo Vaca
+2026-05-08,Cochabamba,Ropa,Polera de algodón,19,94.5,Lucía Fernández
+2026-05-08,Cochabamba,Electrónica,Monitor Nítido 27,2,1767.5,Marco Rocha
+2026-05-08,Cochabamba,Electrónica,Monitor Nítido 27,1,1828.0,Lucía Fernández
+2026-05-08,Cochabamba,Electrónica,Monitor Nítido 27,2,1801.5,Marco Rocha
+2026-05-08,Santa Cruz,Electrónica,Laptop Vértice 14,2,5057.0,Ana Rojas
+2026-05-08,Santa Cruz,Hogar,Juego de sartenes,1,378.5,Ana Rojas
+2026-05-08,Tarija,Librería,Mochila escolar,2,202.5,Sofía Aramayo
+2026-05-09,Cochabamba,Ropa,Zapatillas Trekking,3,554.5,Lucía Fernández
+2026-05-09,Cochabamba,Ropa,Zapatillas Trekking,1,538.0,Marco Rocha
+2026-05-09,Cochabamba,Electrónica,Audífonos Pulso,3,313.5,Lucía Fernández
+2026-05-09,Cochabamba,Librería,Mochila escolar,3,200.5,Marco Rocha
+2026-05-09,La Paz,Librería,Cuaderno universitario,19,17.5,Jorge Mamani
+2026-05-09,La Paz,Ropa,Chamarra de plumas,3,717.0,Diego Villca
+2026-05-09,La Paz,Librería,Mochila escolar,3,203.0,Rosa Quispe
+2026-05-09,Santa Cruz,Electrónica,Laptop Vértice 14,1,5175.0,Ana Rojas
+2026-05-09,Santa Cruz,Hogar,Licuadora Turbo,2,472.0,Carla Suárez
+2026-05-09,Santa Cruz,Ropa,Polera de algodón,15,92.0,Luis Justiniano
+2026-05-09,Tarija,Ropa,Chamarra de plumas,2,717.5,Pablo Vaca
+2026-05-10,Cochabamba,Electrónica,Monitor Nítido 27,2,1781.5,Marco Rocha
+2026-05-10,La Paz,Hogar,Licuadora Turbo,3,466.0,Jorge Mamani
+2026-05-10,La Paz,Librería,Calculadora científica,1,137.5,Diego Villca
+2026-05-10,La Paz,Ropa,Chamarra de plumas,3,690.0,Jorge Mamani
+2026-05-10,Santa Cruz,Hogar,Cafetera Andina,4,628.0,Ana Rojas
+2026-05-10,Santa Cruz,Librería,Cuaderno universitario,14,17.5,Carla Suárez
+2026-05-11,Cochabamba,Ropa,Polera de algodón,5,94.0,Marco Rocha
+2026-05-11,La Paz,Electrónica,Audífonos Pulso,4,316.5,Diego Villca
+2026-05-11,La Paz,Hogar,Cafetera Andina,1,641.0,Rosa Quispe
+2026-05-11,Santa Cruz,Hogar,Juego de sartenes,3,382.0,Ana Rojas
+2026-05-11,Santa Cruz,Electrónica,Laptop Vértice 14,1,4982.5,Ana Rojas
+2026-05-11,Tarija,Hogar,Cafetera Andina,1,643.5,Sofía Aramayo
+2026-05-12,Cochabamba,Librería,Calculadora científica,4,134.0,Marco Rocha
+2026-05-12,Cochabamba,Hogar,Licuadora Turbo,3,471.5,Marco Rocha
+2026-05-12,La Paz,Ropa,Zapatillas Trekking,2,545.0,Jorge Mamani
+2026-05-12,Santa Cruz,Ropa,Zapatillas Trekking,3,538.0,Luis Justiniano
+2026-05-12,Santa Cruz,Librería,Cuaderno universitario,4,17.5,Carla Suárez
+2026-05-12,Santa Cruz,Librería,Calculadora científica,1,136.5,Luis Justiniano
+2026-05-12,Tarija,Electrónica,Laptop Vértice 14,2,5004.5,Sofía Aramayo
+2026-05-13,La Paz,Ropa,Chamarra de plumas,2,712.5,Rosa Quispe
+2026-05-13,La Paz,Electrónica,Laptop Vértice 14,2,5112.5,Rosa Quispe
+2026-05-13,La Paz,Hogar,Licuadora Turbo,2,458.5,Diego Villca
+2026-05-13,La Paz,Electrónica,Laptop Vértice 14,2,5195.0,Jorge Mamani
+2026-05-13,La Paz,Librería,Cuaderno universitario,10,18.0,Rosa Quispe
+2026-05-13,Santa Cruz,Electrónica,Monitor Nítido 27,2,1784.5,Ana Rojas
+2026-05-13,Santa Cruz,Hogar,Juego de sartenes,4,372.0,Luis Justiniano
+2026-05-14,Cochabamba,Electrónica,Laptop Vértice 14,1,5017.0,Lucía Fernández
+2026-05-14,Cochabamba,Electrónica,Monitor Nítido 27,2,1773.5,Marco Rocha
+2026-05-14,Santa Cruz,Librería,Cuaderno universitario,18,17.0,Luis Justiniano
+2026-05-14,Tarija,Librería,Cuaderno universitario,20,17.5,Pablo Vaca
+2026-05-14,Tarija,Ropa,Zapatillas Trekking,3,548.5,Pablo Vaca
+2026-05-15,Cochabamba,Librería,Calculadora científica,1,137.0,Lucía Fernández
+2026-05-15,Cochabamba,Hogar,Cafetera Andina,1,649.5,Marco Rocha
+2026-05-15,Cochabamba,Hogar,Licuadora Turbo,4,456.0,Lucía Fernández
+2026-05-15,Cochabamba,Hogar,Cafetera Andina,3,620.5,Marco Rocha
+2026-05-15,Santa Cruz,Electrónica,Monitor Nítido 27,2,1839.5,Luis Justiniano
+2026-05-15,Santa Cruz,Ropa,Chamarra de plumas,4,706.5,Carla Suárez
+2026-05-15,Santa Cruz,Ropa,Zapatillas Trekking,1,547.0,Carla Suárez
+2026-05-15,Santa Cruz,Hogar,Juego de sartenes,3,379.5,Luis Justiniano
+2026-05-16,Cochabamba,Electrónica,Laptop Vértice 14,2,5097.5,Lucía Fernández
+2026-05-16,Cochabamba,Hogar,Cafetera Andina,1,635.0,Marco Rocha
+2026-05-16,Cochabamba,Hogar,Cafetera Andina,2,640.5,Lucía Fernández
+2026-05-16,Cochabamba,Hogar,Cafetera Andina,1,631.5,Lucía Fernández
+2026-05-16,La Paz,Ropa,Zapatillas Trekking,2,557.0,Rosa Quispe
+2026-05-16,La Paz,Hogar,Cafetera Andina,1,618.5,Diego Villca
+2026-05-16,La Paz,Electrónica,Audífonos Pulso,1,307.5,Rosa Quispe
+2026-05-16,La Paz,Librería,Cuaderno universitario,11,17.0,Diego Villca
+2026-05-16,La Paz,Hogar,Juego de sartenes,3,386.0,Rosa Quispe
+2026-05-16,Santa Cruz,Electrónica,Monitor Nítido 27,2,1792.5,Luis Justiniano
+2026-05-16,Tarija,Librería,Cuaderno universitario,5,18.0,Pablo Vaca
+2026-05-16,Tarija,Hogar,Licuadora Turbo,2,457.0,Sofía Aramayo
+2026-05-16,Tarija,Electrónica,Monitor Nítido 27,1,1812.0,Pablo Vaca
+2026-05-16,Tarija,Ropa,Zapatillas Trekking,4,559.0,Sofía Aramayo
+2026-05-17,Cochabamba,Librería,Cuaderno universitario,8,18.0,Marco Rocha
+2026-05-17,Cochabamba,Electrónica,Monitor Nítido 27,1,1773.5,Lucía Fernández
+2026-05-17,Cochabamba,Hogar,Cafetera Andina,3,648.0,Marco Rocha
+2026-05-17,Cochabamba,Ropa,Zapatillas Trekking,4,555.0,Lucía Fernández
+2026-05-17,Cochabamba,Hogar,Cafetera Andina,2,618.5,Marco Rocha
+2026-05-17,Cochabamba,Hogar,Cafetera Andina,3,627.5,Marco Rocha
+2026-05-17,La Paz,Ropa,Chamarra de plumas,4,706.5,Jorge Mamani
+2026-05-17,La Paz,Electrónica,Audífonos Pulso,4,311.0,Diego Villca
+2026-05-17,La Paz,Hogar,Licuadora Turbo,4,470.5,Diego Villca
+2026-05-17,Santa Cruz,Librería,Cuaderno universitario,11,17.0,Luis Justiniano
+2026-05-17,Santa Cruz,Hogar,Cafetera Andina,2,643.5,Carla Suárez
+2026-05-17,Santa Cruz,Librería,Cuaderno universitario,17,17.5,Ana Rojas
+2026-05-17,Santa Cruz,Librería,Mochila escolar,3,208.5,Ana Rojas
+2026-05-17,Tarija,Librería,Calculadora científica,2,136.0,Pablo Vaca
+2026-05-17,Tarija,Librería,Calculadora científica,1,138.0,Sofía Aramayo
+2026-05-17,Tarija,Librería,Cuaderno universitario,10,17.0,Pablo Vaca
+2026-05-18,Cochabamba,Electrónica,Monitor Nítido 27,2,1784.0,Marco Rocha
+2026-05-18,Cochabamba,Hogar,Cafetera Andina,4,647.0,Marco Rocha
+2026-05-18,Cochabamba,Hogar,Cafetera Andina,2,624.0,Lucía Fernández
+2026-05-18,La Paz,Librería,Cuaderno universitario,4,17.5,Diego Villca
+2026-05-18,Santa Cruz,Electrónica,Audífonos Pulso,2,308.0,Luis Justiniano
+2026-05-18,Santa Cruz,Ropa,Zapatillas Trekking,2,533.0,Ana Rojas
+2026-05-18,Santa Cruz,Librería,Calculadora científica,3,139.0,Luis Justiniano
+2026-05-18,Santa Cruz,Electrónica,Laptop Vértice 14,2,5114.0,Ana Rojas
+2026-05-19,Cochabamba,Electrónica,Monitor Nítido 27,2,1808.0,Marco Rocha
+2026-05-19,Cochabamba,Electrónica,Monitor Nítido 27,1,1840.5,Marco Rocha
+2026-05-19,Cochabamba,Hogar,Cafetera Andina,2,639.5,Marco Rocha
+2026-05-19,La Paz,Hogar,Cafetera Andina,2,643.5,Diego Villca
+2026-05-19,La Paz,Librería,Cuaderno universitario,4,17.0,Diego Villca
+2026-05-19,Santa Cruz,Electrónica,Laptop Vértice 14,2,4959.0,Luis Justiniano
+2026-05-19,Santa Cruz,Hogar,Licuadora Turbo,1,471.5,Carla Suárez
+2026-05-19,Santa Cruz,Electrónica,Laptop Vértice 14,-2,4959.0,Luis Justiniano
+2026-05-19,Tarija,Electrónica,Laptop Vértice 14,1,5123.5,Sofía Aramayo
+2026-05-20,Cochabamba,Electrónica,Monitor Nítido 27,2,1850.0,Marco Rocha
+2026-05-20,La Paz,Electrónica,Monitor Nítido 27,2,1829.0,Rosa Quispe
+2026-05-20,Santa Cruz,Electrónica,Laptop Vértice 14,1,5186.5,Luis Justiniano
+2026-05-20,Santa Cruz,Electrónica,Audífonos Pulso,2,313.5,Luis Justiniano
+2026-05-20,Santa Cruz,Librería,Mochila escolar,2,210.0,Luis Justiniano
+2026-05-20,Santa Cruz,Hogar,Cafetera Andina,3,624.5,Luis Justiniano
+2026-05-20,Tarija,Hogar,Cafetera Andina,4,648.5,Pablo Vaca
+2026-05-21,Cochabamba,Hogar,Juego de sartenes,4,376.5,Marco Rocha
+2026-05-21,Cochabamba,Electrónica,Laptop Vértice 14,2,5152.5,Marco Rocha
+2026-05-21,Cochabamba,Electrónica,Monitor Nítido 27,1,1784.5,Lucía Fernández
+2026-05-21,La Paz,Hogar,Cafetera Andina,1,629.0,Jorge Mamani
+2026-05-21,La Paz,Librería,Cuaderno universitario,5,18.0,Diego Villca
+2026-05-21,La Paz,Ropa,Zapatillas Trekking,3,548.0,Jorge Mamani
+2026-05-21,La Paz,Librería,Calculadora científica,4,136.5,Diego Villca
+2026-05-21,Santa Cruz,Librería,Cuaderno universitario,19,17.5,Ana Rojas
+2026-05-21,Tarija,Librería,Cuaderno universitario,12,18.0,Sofía Aramayo
+2026-05-22,Cochabamba,Ropa,Polera de algodón,18,95.0,Lucía Fernández
+2026-05-22,Cochabamba,Electrónica,Audífonos Pulso,2,308.0,Lucía Fernández
+2026-05-22,Cochabamba,Electrónica,Monitor Nítido 27,1,1840.0,Marco Rocha
+2026-05-22,Cochabamba,Hogar,Cafetera Andina,1,637.0,Lucía Fernández
+2026-05-22,Cochabamba,Hogar,Cafetera Andina,3,646.0,Lucía Fernández
+2026-05-22,La Paz,Electrónica,Monitor Nítido 27,1,1816.0,Jorge Mamani
+2026-05-22,La Paz,Hogar,Licuadora Turbo,3,460.5,Jorge Mamani
+2026-05-22,Santa Cruz,Hogar,Licuadora Turbo,1,478.0,Ana Rojas
+2026-05-22,Santa Cruz,Hogar,Juego de sartenes,1,376.5,Ana Rojas
+2026-05-22,Tarija,Electrónica,Monitor Nítido 27,1,1820.5,Pablo Vaca
+2026-05-22,Tarija,Electrónica,Audífonos Pulso,1,307.5,Pablo Vaca
+2026-05-23,Cochabamba,Ropa,Polera de algodón,13,94.5,Lucía Fernández
+2026-05-23,Cochabamba,Electrónica,Audífonos Pulso,1,306.0,Marco Rocha
+2026-05-23,La Paz,Ropa,Chamarra de plumas,2,702.5,Diego Villca
+2026-05-23,La Paz,Electrónica,Monitor Nítido 27,1,1803.0,Diego Villca
+2026-05-23,La Paz,Hogar,Juego de sartenes,3,381.5,Rosa Quispe
+2026-05-23,La Paz,Hogar,Cafetera Andina,1,624.5,Diego Villca
+2026-05-23,Santa Cruz,Electrónica,Monitor Nítido 27,2,1824.5,Luis Justiniano
+2026-05-23,Santa Cruz,Hogar,Licuadora Turbo,1,471.0,Carla Suárez
+2026-05-24,Cochabamba,Librería,Calculadora científica,1,138.0,Marco Rocha
+2026-05-24,Cochabamba,Electrónica,Laptop Vértice 14,1,5101.0,Lucía Fernández
+2026-05-24,La Paz,Ropa,Polera de algodón,11,93.5,Jorge Mamani
+2026-05-24,La Paz,Ropa,Polera de algodón,7,92.5,Jorge Mamani
+2026-05-24,Santa Cruz,Ropa,Zapatillas Trekking,2,558.5,Luis Justiniano
+2026-05-24,Santa Cruz,Librería,Mochila escolar,4,203.0,Luis Justiniano
+2026-05-24,Santa Cruz,Electrónica,Monitor Nítido 27,1,1802.0,Luis Justiniano
+2026-05-25,Cochabamba,Ropa,Polera de algodón,8,93.5,Lucía Fernández
+2026-05-25,La Paz,Librería,Cuaderno universitario,2,18.0,Diego Villca
+2026-05-25,La Paz,Ropa,Zapatillas Trekking,3,544.5,Jorge Mamani
+2026-05-25,Tarija,Hogar,Licuadora Turbo,4,467.5,Pablo Vaca
+2026-05-25,Tarija,Librería,Cuaderno universitario,13,17.5,Pablo Vaca
+2026-05-26,Cochabamba,Hogar,Juego de sartenes,2,372.5,Marco Rocha
+2026-05-26,Cochabamba,Librería,Mochila escolar,1,208.5,Lucía Fernández
+2026-05-26,Cochabamba,Electrónica,Laptop Vértice 14,1,4969.5,Lucía Fernández
+2026-05-26,Cochabamba,Hogar,Cafetera Andina,2,620.0,Marco Rocha
+2026-05-26,La Paz,Electrónica,Monitor Nítido 27,1,1817.5,Jorge Mamani
+2026-05-26,La Paz,Electrónica,Laptop Vértice 14,2,5142.5,Jorge Mamani
+2026-05-26,La Paz,Ropa,Polera de algodón,12,92.0,Diego Villca
+2026-05-26,La Paz,Electrónica,Laptop Vértice 14,2,4979.5,Rosa Quispe
+2026-05-26,Santa Cruz,Hogar,Cafetera Andina,1,624.5,Carla Suárez
+2026-05-26,Tarija,Electrónica,Laptop Vértice 14,1,5006.5,Pablo Vaca
+2026-05-27,Cochabamba,Hogar,Licuadora Turbo,4,476.5,Lucía Fernández
+2026-05-27,Cochabamba,Librería,Cuaderno universitario,9,17.5,Marco Rocha
+2026-05-27,Cochabamba,Librería,Mochila escolar,1,200.5,Marco Rocha
+2026-05-27,Cochabamba,Librería,Calculadora científica,4,139.0,Lucía Fernández
+2026-05-27,Cochabamba,Electrónica,Monitor Nítido 27,1,1837.5,Marco Rocha
+2026-05-27,La Paz,Electrónica,Audífonos Pulso,2,310.0,Rosa Quispe
+2026-05-27,La Paz,Librería,Mochila escolar,4,206.5,Jorge Mamani
+2026-05-27,La Paz,Librería,Cuaderno universitario,4,17.5,Rosa Quispe
+2026-05-27,Santa Cruz,Librería,Cuaderno universitario,5,17.5,Ana Rojas
+2026-05-28,Cochabamba,Librería,Cuaderno universitario,3,17.5,Marco Rocha
+2026-05-28,Cochabamba,Hogar,Cafetera Andina,1,627.5,Marco Rocha
+2026-05-28,La Paz,Ropa,Zapatillas Trekking,2,558.0,Jorge Mamani
+2026-05-28,La Paz,Ropa,Polera de algodón,3,91.0,Jorge Mamani
+2026-05-28,Santa Cruz,Hogar,Licuadora Turbo,1,467.5,Luis Justiniano
+2026-05-28,Santa Cruz,Electrónica,Laptop Vértice 14,2,5119.0,Ana Rojas
+2026-05-28,Santa Cruz,Librería,Calculadora científica,4,137.0,Carla Suárez
+2026-05-28,Santa Cruz,Librería,Calculadora científica,2,139.5,Carla Suárez
+2026-05-28,Tarija,Librería,Calculadora científica,3,133.5,Pablo Vaca
+2026-05-29,Cochabamba,Hogar,Licuadora Turbo,1,477.0,Marco Rocha
+2026-05-29,Cochabamba,Electrónica,Monitor Nítido 27,2,1802.0,Lucía Fernández
+2026-05-29,Cochabamba,Hogar,Cafetera Andina,1,647.5,Marco Rocha
+2026-05-29,La Paz,Ropa,Chamarra de plumas,4,709.5,Diego Villca
+2026-05-29,La Paz,Ropa,Polera de algodón,5,93.5,Rosa Quispe
+2026-05-29,La Paz,Librería,Mochila escolar,3,208.0,Jorge Mamani
+2026-05-29,Santa Cruz,Librería,Cuaderno universitario,14,17.5,Luis Justiniano
+2026-05-29,Santa Cruz,Hogar,Licuadora Turbo,3,460.5,Ana Rojas
+2026-05-29,Santa Cruz,Ropa,Zapatillas Trekking,4,550.0,Carla Suárez
+2026-05-29,Santa Cruz,Ropa,Zapatillas Trekking,-2,550.0,Carla Suárez
+2026-05-30,Cochabamba,Electrónica,Laptop Vértice 14,1,5171.0,Lucía Fernández
+2026-05-30,Cochabamba,Librería,Mochila escolar,3,201.5,Lucía Fernández
+2026-05-30,La Paz,Hogar,Cafetera Andina,2,645.0,Diego Villca
+2026-05-30,Santa Cruz,Hogar,Cafetera Andina,1,641.0,Luis Justiniano
+2026-05-30,Santa Cruz,Ropa,Zapatillas Trekking,4,559.0,Luis Justiniano
+2026-05-31,Cochabamba,Hogar,Cafetera Andina,3,621.0,Marco Rocha
+2026-05-31,La Paz,Hogar,Juego de sartenes,4,373.5,Rosa Quispe
+2026-05-31,Santa Cruz,Librería,Cuaderno universitario,12,18.0,Luis Justiniano
+2026-05-31,Santa Cruz,Ropa,Chamarra de plumas,4,710.0,Carla Suárez
+2026-05-31,Santa Cruz,Electrónica,Monitor Nítido 27,1,1780.0,Luis Justiniano
+2026-05-31,Santa Cruz,Hogar,Licuadora Turbo,1,472.0,Ana Rojas
+2026-05-31,Santa Cruz,Librería,Mochila escolar,2,202.5,Ana Rojas
+2026-05-31,Santa Cruz,Ropa,Chamarra de plumas,2,706.5,Ana Rojas
+2026-05-31,Tarija,Electrónica,Monitor Nítido 27,1,1817.0,Sofía Aramayo
+2026-05-31,Tarija,Hogar,Cafetera Andina,4,631.5,Sofía Aramayo
+2026-05-31,Tarija,Electrónica,Monitor Nítido 27,1,1760.0,Pablo Vaca
+2026-05-31,Tarija,Electrónica,Monitor Nítido 27,1,1820.5,Pablo Vaca
+2026-06-01,Cochabamba,Electrónica,Laptop Vértice 14,1,4941.0,Marco Rocha
+2026-06-01,Cochabamba,Hogar,Cafetera Andina,1,647.5,Lucía Fernández
+2026-06-01,La Paz,Librería,Calculadora científica,1,135.5,Diego Villca
+2026-06-01,Santa Cruz,Ropa,Polera de algodón,20,91.0,Luis Justiniano
+2026-06-01,Santa Cruz,Hogar,Cafetera Andina,4,624.0,Luis Justiniano
+2026-06-02,Cochabamba,Hogar,Juego de sartenes,4,389.0,Lucía Fernández
+2026-06-02,Cochabamba,Ropa,Chamarra de plumas,3,709.5,Marco Rocha
+2026-06-02,Cochabamba,Librería,Mochila escolar,1,203.5,Lucía Fernández
+2026-06-02,La Paz,Electrónica,Laptop Vértice 14,2,5005.5,Jorge Mamani
+2026-06-02,La Paz,Electrónica,Monitor Nítido 27,2,1792.5,Diego Villca
+2026-06-02,La Paz,Librería,Cuaderno universitario,4,18.0,Rosa Quispe
+2026-06-02,Santa Cruz,Librería,Cuaderno universitario,19,17.5,Luis Justiniano
+2026-06-02,Santa Cruz,Hogar,Juego de sartenes,2,383.0,Luis Justiniano
+2026-06-02,Santa Cruz,Electrónica,Laptop Vértice 14,1,4943.0,Ana Rojas
+2026-06-02,Tarija,Electrónica,Monitor Nítido 27,2,1805.0,Pablo Vaca
+2026-06-02,Tarija,Ropa,Chamarra de plumas,2,716.0,Sofía Aramayo
+2026-06-03,Cochabamba,Hogar,Cafetera Andina,3,622.0,Marco Rocha
+2026-06-03,Cochabamba,Electrónica,Monitor Nítido 27,1,1788.0,Marco Rocha
+2026-06-03,Cochabamba,Librería,Cuaderno universitario,15,17.5,Marco Rocha
+2026-06-03,Cochabamba,Electrónica,Audífonos Pulso,4,310.5,Marco Rocha
+2026-06-03,Cochabamba,Librería,Cuaderno universitario,7,17.5,Lucía Fernández
+2026-06-03,Cochabamba,Hogar,Cafetera Andina,4,621.0,Lucía Fernández
+2026-06-03,La Paz,Hogar,Juego de sartenes,4,383.5,Diego Villca
+2026-06-03,La Paz,Hogar,Cafetera Andina,4,639.0,Rosa Quispe
+2026-06-03,La Paz,Ropa,Zapatillas Trekking,4,552.0,Rosa Quispe
+2026-06-03,Santa Cruz,Hogar,Juego de sartenes,1,380.5,Luis Justiniano
+2026-06-04,Cochabamba,Ropa,Zapatillas Trekking,2,545.5,Marco Rocha
+2026-06-04,Cochabamba,Electrónica,Audífonos Pulso,3,312.5,Lucía Fernández
+2026-06-04,Cochabamba,Electrónica,Monitor Nítido 27,2,1759.0,Lucía Fernández
+2026-06-04,Cochabamba,Hogar,Cafetera Andina,3,623.5,Marco Rocha
+2026-06-04,La Paz,Ropa,Chamarra de plumas,4,697.0,Jorge Mamani
+2026-06-04,Santa Cruz,Electrónica,Audífonos Pulso,3,309.0,Luis Justiniano
+2026-06-04,Santa Cruz,Librería,Mochila escolar,4,200.5,Carla Suárez
+2026-06-04,Santa Cruz,Librería,Mochila escolar,1,200.5,Luis Justiniano
+2026-06-04,Santa Cruz,Ropa,Polera de algodón,10,94.5,Carla Suárez
+2026-06-04,Santa Cruz,Hogar,Cafetera Andina,2,635.0,Carla Suárez
+2026-06-04,Tarija,Librería,Mochila escolar,2,200.0,Sofía Aramayo
+2026-06-05,Cochabamba,Hogar,Juego de sartenes,4,387.5,Marco Rocha
+2026-06-05,Cochabamba,Hogar,Cafetera Andina,1,648.0,Marco Rocha
+2026-06-05,La Paz,Hogar,Juego de sartenes,3,376.5,Jorge Mamani
+2026-06-05,La Paz,Hogar,Licuadora Turbo,2,474.0,Diego Villca
+2026-06-05,La Paz,Ropa,Chamarra de plumas,1,685.0,Diego Villca
+2026-06-05,La Paz,Electrónica,Laptop Vértice 14,1,5146.5,Diego Villca
+2026-06-05,La Paz,Librería,Calculadora científica,1,133.5,Jorge Mamani
+2026-06-05,Santa Cruz,Hogar,Cafetera Andina,4,645.5,Carla Suárez
+2026-06-05,Santa Cruz,Hogar,Cafetera Andina,1,618.5,Carla Suárez
+2026-06-05,Tarija,Hogar,Licuadora Turbo,1,471.0,Pablo Vaca
+2026-06-06,Cochabamba,Electrónica,Monitor Nítido 27,2,1848.5,Lucía Fernández
+2026-06-06,La Paz,Electrónica,Audífonos Pulso,1,304.0,Diego Villca
+2026-06-06,La Paz,Librería,Calculadora científica,3,138.5,Rosa Quispe
+2026-06-06,Santa Cruz,Hogar,Cafetera Andina,1,620.0,Carla Suárez
+2026-06-06,Santa Cruz,Hogar,Juego de sartenes,3,380.5,Carla Suárez
+2026-06-06,Santa Cruz,Hogar,Cafetera Andina,2,638.5,Luis Justiniano
+2026-06-06,Tarija,Hogar,Juego de sartenes,1,386.5,Sofía Aramayo
+2026-06-06,Tarija,Hogar,Licuadora Turbo,4,459.5,Sofía Aramayo
+2026-06-07,Cochabamba,Librería,Calculadora científica,2,134.5,Marco Rocha
+2026-06-07,Cochabamba,Librería,Calculadora científica,4,134.0,Lucía Fernández
+2026-06-07,Cochabamba,Electrónica,Monitor Nítido 27,2,1834.5,Lucía Fernández
+2026-06-07,Cochabamba,Hogar,Cafetera Andina,3,644.0,Marco Rocha
+2026-06-07,La Paz,Librería,Calculadora científica,1,135.0,Rosa Quispe
+2026-06-07,Santa Cruz,Librería,Calculadora científica,2,135.0,Luis Justiniano
+2026-06-07,Santa Cruz,Electrónica,Audífonos Pulso,2,315.0,Luis Justiniano
+2026-06-07,Tarija,Hogar,Juego de sartenes,2,372.5,Sofía Aramayo
+2026-06-08,Cochabamba,Librería,Mochila escolar,1,207.5,Marco Rocha
+2026-06-08,Cochabamba,Hogar,Juego de sartenes,3,376.0,Lucía Fernández
+2026-06-08,Cochabamba,Electrónica,Monitor Nítido 27,1,1792.0,Marco Rocha
+2026-06-08,Cochabamba,Electrónica,Monitor Nítido 27,2,1845.0,Marco Rocha
+2026-06-08,Cochabamba,Hogar,Licuadora Turbo,2,476.0,Marco Rocha
+2026-06-08,Cochabamba,Electrónica,Monitor Nítido 27,2,1796.0,Lucía Fernández
+2026-06-08,Cochabamba,Electrónica,Monitor Nítido 27,2,1760.5,Marco Rocha
+2026-06-08,Cochabamba,Hogar,Cafetera Andina,2,632.0,Marco Rocha
+2026-06-08,Cochabamba,Hogar,Licuadora Turbo,-2,476.0,Marco Rocha
+2026-06-08,La Paz,Librería,Calculadora científica,3,136.5,Rosa Quispe
+2026-06-08,La Paz,Ropa,Zapatillas Trekking,4,546.5,Rosa Quispe
+2026-06-08,La Paz,Electrónica,Audífonos Pulso,4,316.0,Diego Villca
+2026-06-08,La Paz,Hogar,Cafetera Andina,4,620.0,Rosa Quispe
+2026-06-08,La Paz,Hogar,Juego de sartenes,3,372.5,Rosa Quispe
+2026-06-08,Santa Cruz,Hogar,Juego de sartenes,1,380.0,Ana Rojas
+2026-06-08,Santa Cruz,Hogar,Cafetera Andina,4,644.5,Luis Justiniano
+2026-06-09,Cochabamba,Electrónica,Audífonos Pulso,4,314.5,Marco Rocha
+2026-06-09,La Paz,Hogar,Cafetera Andina,4,626.0,Jorge Mamani
+2026-06-09,La Paz,Electrónica,Laptop Vértice 14,1,5071.0,Diego Villca
+2026-06-09,La Paz,Librería,Cuaderno universitario,16,17.5,Jorge Mamani
+2026-06-09,Santa Cruz,Librería,Mochila escolar,2,202.5,Ana Rojas
+2026-06-09,Santa Cruz,Librería,Cuaderno universitario,16,17.0,Luis Justiniano
+2026-06-09,Santa Cruz,Librería,Calculadora científica,3,135.0,Luis Justiniano
+2026-06-09,Santa Cruz,Electrónica,Monitor Nítido 27,1,1799.5,Luis Justiniano
+2026-06-09,Tarija,Electrónica,Audífonos Pulso,2,319.5,Pablo Vaca
+2026-06-09,Tarija,Hogar,Licuadora Turbo,1,459.0,Pablo Vaca
+2026-06-10,Cochabamba,Hogar,Cafetera Andina,1,631.0,Lucía Fernández
+2026-06-10,La Paz,Librería,Cuaderno universitario,10,18.0,Jorge Mamani
+2026-06-10,La Paz,Electrónica,Audífonos Pulso,4,313.5,Diego Villca
+2026-06-10,La Paz,Librería,Mochila escolar,3,206.5,Diego Villca
+2026-06-10,La Paz,Librería,Calculadora científica,1,134.0,Diego Villca
+2026-06-10,La Paz,Hogar,Juego de sartenes,1,389.0,Diego Villca
+2026-06-10,Santa Cruz,Hogar,Juego de sartenes,4,380.5,Luis Justiniano
+2026-06-10,Santa Cruz,Electrónica,Monitor Nítido 27,2,1817.0,Ana Rojas
+2026-06-10,Santa Cruz,Librería,Mochila escolar,1,202.5,Ana Rojas
+2026-06-10,Santa Cruz,Electrónica,Monitor Nítido 27,1,1810.5,Ana Rojas
+2026-06-10,Santa Cruz,Electrónica,Laptop Vértice 14,1,4947.5,Luis Justiniano
+2026-06-10,Santa Cruz,Ropa,Polera de algodón,3,91.5,Ana Rojas
+2026-06-10,Santa Cruz,Hogar,Cafetera Andina,3,647.5,Luis Justiniano
+2026-06-10,Santa Cruz,Hogar,Juego de sartenes,4,377.0,Carla Suárez
+2026-06-11,Cochabamba,Hogar,Juego de sartenes,3,374.0,Marco Rocha
+2026-06-11,Cochabamba,Electrónica,Monitor Nítido 27,1,1838.0,Lucía Fernández
+2026-06-11,Cochabamba,Electrónica,Monitor Nítido 27,1,1817.5,Marco Rocha
+2026-06-11,Cochabamba,Electrónica,Monitor Nítido 27,2,1845.5,Marco Rocha
+2026-06-11,La Paz,Hogar,Juego de sartenes,2,380.0,Rosa Quispe
+2026-06-11,La Paz,Librería,Cuaderno universitario,18,17.5,Jorge Mamani
+2026-06-11,Santa Cruz,Ropa,Polera de algodón,10,93.5,Carla Suárez
+2026-06-11,Santa Cruz,Ropa,Zapatillas Trekking,4,551.0,Ana Rojas
+2026-06-11,Tarija,Ropa,Zapatillas Trekking,3,548.0,Pablo Vaca
+2026-06-11,Tarija,Librería,Mochila escolar,3,200.0,Pablo Vaca
+2026-06-11,Tarija,Electrónica,Audífonos Pulso,1,307.0,Sofía Aramayo
+2026-06-12,Cochabamba,Electrónica,Audífonos Pulso,1,308.0,Lucía Fernández
+2026-06-12,Cochabamba,Electrónica,Monitor Nítido 27,2,1848.5,Marco Rocha
+2026-06-12,Cochabamba,Electrónica,Monitor Nítido 27,2,1818.0,Lucía Fernández
+2026-06-12,La Paz,Ropa,Polera de algodón,13,94.0,Diego Villca
+2026-06-12,Santa Cruz,Librería,Calculadora científica,3,135.0,Ana Rojas
+2026-06-12,Santa Cruz,Electrónica,Laptop Vértice 14,1,4965.0,Carla Suárez
+2026-06-12,Santa Cruz,Electrónica,Audífonos Pulso,2,313.5,Ana Rojas
+2026-06-12,Santa Cruz,Hogar,Cafetera Andina,1,626.5,Carla Suárez
+2026-06-12,Tarija,Librería,Mochila escolar,4,203.0,Pablo Vaca
+2026-06-12,Tarija,Electrónica,Audífonos Pulso,1,314.5,Sofía Aramayo
+2026-06-13,Cochabamba,Electrónica,Audífonos Pulso,3,319.0,Lucía Fernández
+2026-06-13,Cochabamba,Electrónica,Monitor Nítido 27,2,1828.5,Marco Rocha
+2026-06-13,Cochabamba,Hogar,Cafetera Andina,1,647.0,Lucía Fernández
+2026-06-13,Cochabamba,Electrónica,Audífonos Pulso,3,309.0,Marco Rocha
+2026-06-13,Cochabamba,Electrónica,Audífonos Pulso,4,317.5,Lucía Fernández
+2026-06-13,La Paz,Hogar,Licuadora Turbo,1,475.5,Diego Villca
+2026-06-13,La Paz,Electrónica,Audífonos Pulso,1,317.5,Jorge Mamani
+2026-06-13,Santa Cruz,Librería,Cuaderno universitario,9,17.0,Carla Suárez
+2026-06-13,Santa Cruz,Librería,Calculadora científica,1,139.5,Ana Rojas
+2026-06-14,Cochabamba,Electrónica,Monitor Nítido 27,1,,Marco Rocha
+2026-06-14,La Paz,Librería,Calculadora científica,4,139.5,Rosa Quispe
+2026-06-14,Santa Cruz,Electrónica,Audífonos Pulso,4,307.5,Luis Justiniano
+2026-06-14,Santa Cruz,Librería,Mochila escolar,4,202.5,Ana Rojas
+2026-06-14,Santa Cruz,Hogar,Juego de sartenes,1,385.5,Ana Rojas
+2026-06-14,Santa Cruz,Electrónica,Laptop Vértice 14,1,5128.0,Ana Rojas
+2026-06-14,Tarija,Electrónica,Audífonos Pulso,4,310.0,Sofía Aramayo
+2026-06-14,Tarija,Electrónica,Audífonos Pulso,4,305.0,Pablo Vaca
+2026-06-15,Cochabamba,Hogar,Cafetera Andina,1,644.5,Lucía Fernández
+2026-06-15,Tarija,Hogar,Licuadora Turbo,3,478.0,Pablo Vaca
+2026-06-16,La Paz,Hogar,Juego de sartenes,1,386.5,Diego Villca
+2026-06-16,La Paz,Ropa,Chamarra de plumas,3,709.0,Diego Villca
+2026-06-16,La Paz,Electrónica,Audífonos Pulso,4,319.5,Diego Villca
+2026-06-16,Santa Cruz,Librería,Calculadora científica,3,135.5,Luis Justiniano
+2026-06-16,Santa Cruz,Librería,Cuaderno universitario,9,18.0,Carla Suárez
+2026-06-16,Tarija,Librería,Cuaderno universitario,6,17.5,Sofía Aramayo
+2026-06-16,Tarija,Librería,Cuaderno universitario,13,17.0,Sofía Aramayo
+2026-06-16,Tarija,Hogar,Licuadora Turbo,2,459.5,Sofía Aramayo
+2026-06-17,La Paz,Electrónica,Monitor Nítido 27,2,1783.0,Diego Villca
+2026-06-17,La Paz,Electrónica,Monitor Nítido 27,1,1845.5,Diego Villca
+2026-06-17,Santa Cruz,Librería,Cuaderno universitario,6,17.5,Luis Justiniano
+2026-06-18,Cochabamba,Hogar,Juego de sartenes,1,382.0,Lucía Fernández
+2026-06-18,Cochabamba,Electrónica,Monitor Nítido 27,1,1832.0,Marco Rocha
+2026-06-18,Cochabamba,Hogar,Cafetera Andina,3,641.0,Lucía Fernández
+2026-06-18,La Paz,Librería,Mochila escolar,2,210.0,Rosa Quispe
+2026-06-18,Santa Cruz,Hogar,Cafetera Andina,4,646.0,Ana Rojas
+2026-06-18,Santa Cruz,Electrónica,Laptop Vértice 14,2,5082.5,Carla Suárez
+2026-06-19,Cochabamba,Librería,Mochila escolar,3,202.0,Lucía Fernández
+2026-06-19,Cochabamba,Hogar,Cafetera Andina,4,623.5,Lucía Fernández
+2026-06-19,La Paz,Hogar,Juego de sartenes,1,379.0,Rosa Quispe
+2026-06-19,La Paz,Hogar,Cafetera Andina,4,627.5,Rosa Quispe
+2026-06-19,La Paz,Librería,Mochila escolar,2,201.5,Diego Villca
+2026-06-19,Santa Cruz,Electrónica,Monitor Nítido 27,1,1829.5,Ana Rojas
+2026-06-19,Tarija,Hogar,Juego de sartenes,2,380.5,Pablo Vaca
+2026-06-19,Tarija,Electrónica,Monitor Nítido 27,1,1760.5,Sofía Aramayo
+2026-06-20,Cochabamba,Ropa,Polera de algodón,13,91.5,Lucía Fernández
+2026-06-20,Cochabamba,Hogar,Cafetera Andina,3,617.5,Marco Rocha
+2026-06-20,La Paz,Librería,Calculadora científica,3,135.5,Diego Villca
+2026-06-20,La Paz,Librería,Calculadora científica,4,140.0,Rosa Quispe
+2026-06-20,La Paz,Librería,Calculadora científica,1,134.5,Diego Villca
+2026-06-20,La Paz,Librería,Mochila escolar,3,200.0,Rosa Quispe
+2026-06-20,Santa Cruz,Ropa,Zapatillas Trekking,2,547.0,Luis Justiniano
+2026-06-20,Santa Cruz,Electrónica,Monitor Nítido 27,2,1830.0,Carla Suárez
+2026-06-20,Santa Cruz,Electrónica,Audífonos Pulso,1,310.0,Luis Justiniano
+2026-06-20,Tarija,Ropa,Chamarra de plumas,4,689.5,Sofía Aramayo
+2026-06-21,Cochabamba,Electrónica,Monitor Nítido 27,2,1834.0,Marco Rocha
+2026-06-21,Cochabamba,Electrónica,Audífonos Pulso,3,310.5,Lucía Fernández
+2026-06-21,Cochabamba,Electrónica,Monitor Nítido 27,2,1768.5,Lucía Fernández
+2026-06-21,La Paz,Hogar,Licuadora Turbo,4,462.5,Diego Villca
+2026-06-21,La Paz,Librería,Mochila escolar,3,209.0,Jorge Mamani
+2026-06-21,Santa Cruz,Electrónica,Monitor Nítido 27,1,1827.0,Carla Suárez
+2026-06-21,Santa Cruz,Librería,Calculadora científica,4,137.5,Carla Suárez
+2026-06-22,Cochabamba,Ropa,Polera de algodón,15,91.0,Lucía Fernández
+2026-06-22,Cochabamba,Hogar,Cafetera Andina,1,639.5,Marco Rocha
+2026-06-22,Cochabamba,Hogar,Juego de sartenes,2,387.5,Marco Rocha
+2026-06-22,La Paz,Hogar,Licuadora Turbo,3,467.5,Diego Villca
+2026-06-22,La Paz,Hogar,Licuadora Turbo,1,466.5,Rosa Quispe
+2026-06-22,La Paz,Electrónica,Laptop Vértice 14,2,5122.5,Jorge Mamani
+2026-06-22,Santa Cruz,Librería,Calculadora científica,1,135.0,Luis Justiniano
+2026-06-22,Santa Cruz,Hogar,Juego de sartenes,1,380.5,Luis Justiniano
+2026-06-22,Tarija,Electrónica,Monitor Nítido 27,2,1842.0,Sofía Aramayo
+2026-06-23,Cochabamba,Librería,Cuaderno universitario,4,17.5,Marco Rocha
+2026-06-23,Cochabamba,Hogar,Cafetera Andina,2,631.0,Marco Rocha
+2026-06-23,La Paz,Electrónica,Laptop Vértice 14,2,5191.0,Diego Villca
+2026-06-23,La Paz,Electrónica,Laptop Vértice 14,1,5070.5,Diego Villca
+2026-06-23,La Paz,Hogar,Juego de sartenes,1,377.5,Rosa Quispe
+2026-06-23,La Paz,Librería,Mochila escolar,3,209.0,Jorge Mamani
+2026-06-23,Santa Cruz,Electrónica,Monitor Nítido 27,1,1782.5,Carla Suárez
+2026-06-23,Tarija,Librería,Calculadora científica,1,136.5,Sofía Aramayo
+2026-06-23,Tarija,Electrónica,Audífonos Pulso,4,310.0,Sofía Aramayo
+2026-06-24,Cochabamba,Librería,Calculadora científica,1,139.5,Lucía Fernández
+2026-06-24,Cochabamba,Electrónica,Monitor Nítido 27,2,1797.0,Marco Rocha
+2026-06-24,La Paz,Electrónica,Monitor Nítido 27,1,1770.0,Diego Villca
+2026-06-24,La Paz,Librería,Mochila escolar,3,205.5,Rosa Quispe
+2026-06-24,La Paz,Electrónica,Monitor Nítido 27,2,1799.0,Jorge Mamani
+2026-06-24,Santa Cruz,Ropa,Chamarra de plumas,4,708.5,Carla Suárez
+2026-06-24,Santa Cruz,Librería,Calculadora científica,3,139.0,Ana Rojas
+2026-06-24,Santa Cruz,Librería,Calculadora científica,3,139.0,Luis Justiniano
+2026-06-24,Santa Cruz,Librería,Mochila escolar,4,202.0,Luis Justiniano
+2026-06-25,Cochabamba,Hogar,Cafetera Andina,1,627.5,Lucía Fernández
+2026-06-25,La Paz,Librería,Cuaderno universitario,2,18.0,Jorge Mamani
+2026-06-25,La Paz,Librería,Calculadora científica,1,135.0,Diego Villca
+2026-06-25,Santa Cruz,Librería,Cuaderno universitario,14,17.5,Luis Justiniano
+2026-06-25,Santa Cruz,Librería,Calculadora científica,4,139.0,Luis Justiniano
+2026-06-25,Santa Cruz,Ropa,Polera de algodón,16,94.0,Ana Rojas
+2026-06-25,Tarija,Hogar,Cafetera Andina,4,647.5,Pablo Vaca
+2026-06-26,Cochabamba,Electrónica,Monitor Nítido 27,2,1818.0,Lucía Fernández
+2026-06-26,Cochabamba,Hogar,Cafetera Andina,3,643.0,Marco Rocha
+2026-06-26,La Paz,Librería,Calculadora científica,1,139.0,Jorge Mamani
+2026-06-26,La Paz,Ropa,Zapatillas Trekking,1,559.5,Jorge Mamani
+2026-06-26,Santa Cruz,Librería,Calculadora científica,4,134.5,Carla Suárez
+2026-06-26,Santa Cruz,Librería,Calculadora científica,2,135.0,Luis Justiniano
+2026-06-26,Tarija,Librería,Cuaderno universitario,12,17.5,Sofía Aramayo
+2026-06-26,Tarija,Librería,Cuaderno universitario,9,17.5,Pablo Vaca
+2026-06-27,Cochabamba,Hogar,Juego de sartenes,3,376.0,Marco Rocha
+2026-06-27,Cochabamba,Electrónica,Monitor Nítido 27,1,1809.0,Marco Rocha
+2026-06-27,Cochabamba,Ropa,Zapatillas Trekking,4,535.5,Marco Rocha
+2026-06-27,Cochabamba,Electrónica,Laptop Vértice 14,2,5156.5,Marco Rocha
+2026-06-27,Cochabamba,Librería,Calculadora científica,3,133.0,Marco Rocha
+2026-06-27,Cochabamba,Hogar,Juego de sartenes,3,388.0,Marco Rocha
+2026-06-27,Cochabamba,Electrónica,Laptop Vértice 14,1,5186.0,Marco Rocha
+2026-06-27,La Paz,Librería,Mochila escolar,1,210.0,Rosa Quispe
+2026-06-27,La Paz,Librería,Mochila escolar,1,200.5,Rosa Quispe
+2026-06-27,La Paz,Hogar,Licuadora Turbo,4,474.0,Diego Villca
+2026-06-27,La Paz,Electrónica,Laptop Vértice 14,1,5074.5,Rosa Quispe
+2026-06-27,Santa Cruz,Librería,Calculadora científica,1,139.0,Carla Suárez
+2026-06-27,Santa Cruz,Librería,Cuaderno universitario,18,18.0,Carla Suárez
+2026-06-28,Cochabamba,Librería,Cuaderno universitario,19,18.0,Marco Rocha
+2026-06-28,Cochabamba,Electrónica,Monitor Nítido 27,1,1767.0,Lucía Fernández
+2026-06-28,La Paz,Electrónica,Laptop Vértice 14,2,5007.5,Rosa Quispe
+2026-06-28,La Paz,Librería,Calculadora científica,1,140.0,Jorge Mamani
+2026-06-28,Santa Cruz,Librería,Cuaderno universitario,12,17.0,Luis Justiniano
+2026-06-28,Santa Cruz,Librería,Calculadora científica,1,136.5,Luis Justiniano
+2026-06-28,Santa Cruz,Electrónica,Monitor Nítido 27,2,1785.5,Ana Rojas
+2026-06-28,Santa Cruz,Hogar,Juego de sartenes,3,377.5,Carla Suárez
+2026-06-28,Tarija,Hogar,Juego de sartenes,2,376.0,Sofía Aramayo
+2026-06-28,Tarija,Electrónica,Audífonos Pulso,1,305.0,Sofía Aramayo
+2026-06-29,Cochabamba,Electrónica,Audífonos Pulso,2,318.0,Lucía Fernández
+2026-06-29,Cochabamba,Hogar,Licuadora Turbo,4,474.5,Marco Rocha
+2026-06-29,Cochabamba,Electrónica,Monitor Nítido 27,2,1833.0,Lucía Fernández
+2026-06-29,Cochabamba,Librería,Calculadora científica,1,134.0,Lucía Fernández
+2026-06-29,Cochabamba,Hogar,Juego de sartenes,1,376.5,Lucía Fernández
+2026-06-29,Cochabamba,Hogar,Cafetera Andina,3,636.5,Marco Rocha
+2026-06-29,La Paz,Ropa,Polera de algodón,8,94.5,Rosa Quispe
+2026-06-29,La Paz,Electrónica,Audífonos Pulso,4,311.0,Jorge Mamani
+2026-06-29,La Paz,Ropa,Polera de algodón,13,92.5,Rosa Quispe
+2026-06-29,La Paz,Ropa,Polera de algodón,9,94.5,Jorge Mamani
+2026-06-29,Santa Cruz,Electrónica,Laptop Vértice 14,1,5167.0,Carla Suárez
+2026-06-29,Santa Cruz,Hogar,Juego de sartenes,4,387.5,Luis Justiniano
+2026-06-30,Cochabamba,Electrónica,Monitor Nítido 27,2,1800.5,Lucía Fernández
+2026-06-30,Cochabamba,Hogar,Cafetera Andina,4,621.0,Lucía Fernández
+2026-06-30,La Paz,Librería,Mochila escolar,4,208.0,Rosa Quispe
+2026-06-30,La Paz,Librería,Mochila escolar,4,204.5,Diego Villca
+2026-06-30,Santa Cruz,Librería,Calculadora científica,2,133.5,Ana Rojas
+2026-06-30,Santa Cruz,Hogar,Juego de sartenes,3,383.5,Ana Rojas
+2026-06-30,Santa Cruz,Electrónica,Monitor Nítido 27,1,1759.0,Carla Suárez
+2026-06-30,Santa Cruz,Electrónica,Laptop Vértice 14,1,5192.0,Ana Rojas
+2026-06-30,Tarija,Librería,Mochila escolar,1,200.5,Pablo Vaca
+2026-06-30,Tarija,Electrónica,Laptop Vértice 14,1,5138.5,Sofía Aramayo
+2026-06-30,Tarija,Librería,Mochila escolar,2,208.5,Sofía Aramayo

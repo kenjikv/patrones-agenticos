@@ -1,0 +1,51 @@
+2026-11-26 13:48:22 INFO  cobro autorizado pedido=587207 proveedor=PayAndes 318 ms
+2026-11-26 13:52:55 INFO  cobro autorizado pedido=594510 proveedor=PayAndes 223 ms
+2026-11-26 13:56:18 INFO  cobro autorizado pedido=578696 proveedor=PayAndes 289 ms
+2026-11-26 14:00:22 INFO  cobro autorizado pedido=513579 proveedor=PayAndes 339 ms
+2026-11-26 14:04:13 INFO  cobro autorizado pedido=520280 proveedor=PayAndes 333 ms
+2026-11-26 14:08:14 INFO  cobro autorizado pedido=514184 proveedor=PayAndes 299 ms
+2026-11-26 14:08:33 WARN  proveedor PayAndes latencia 1.9 s (umbral 1.5 s), 1 caso
+2026-11-26 14:12:54 INFO  cobro autorizado pedido=572910 proveedor=PayAndes 304 ms
+2026-11-26 14:16:07 INFO  cobro autorizado pedido=599956 proveedor=PayAndes 281 ms
+2026-11-26 14:20:05 INFO  señal de apagado recibida, drenando v2.8.0
+2026-11-26 14:20:41 INFO  iniciando pagos-api v2.8.1 (perfil=prod)
+2026-11-26 14:20:43 INFO  configuración cargada desde application-prod.yaml (3 valores por defecto aplicados)
+2026-11-26 14:20:44 INFO  HikariPool-1 iniciado: minimo=2 maximo=5 timeout_conexion=5000 ms
+2026-11-26 14:20:46 INFO  SDK PayAndes 4.2.0 inicializado, reintentos=3
+2026-11-26 14:20:47 INFO  healthcheck /salud OK
+2026-11-26 14:22:14 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=46)
+2026-11-26 14:23:54 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=41)
+2026-11-26 14:24:01 WARN  cobro devuelto al cliente con 503: sin conexión disponible
+2026-11-26 14:24:49 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=45)
+2026-11-26 14:24:52 INFO  cobro autorizado pedido=681490 espera_conexion=4356 ms consulta=15 ms
+2026-11-26 14:25:59 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=47)
+2026-11-26 14:26:01 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=36)
+2026-11-26 14:27:17 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=33)
+2026-11-26 14:27:44 INFO  cobro autorizado pedido=699930 espera_conexion=3732 ms consulta=12 ms
+2026-11-26 14:28:00 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=39)
+2026-11-26 14:28:11 WARN  cobro devuelto al cliente con 503: sin conexión disponible
+2026-11-26 14:29:36 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=32)
+2026-11-26 14:30:04 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=40)
+2026-11-26 14:30:09 INFO  cobro autorizado pedido=697120 espera_conexion=4396 ms consulta=7 ms
+2026-11-26 14:31:47 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=30)
+2026-11-26 14:32:13 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=44)
+2026-11-26 14:32:24 WARN  cobro devuelto al cliente con 503: sin conexión disponible
+2026-11-26 14:33:21 INFO  cobro autorizado pedido=620631 espera_conexion=3857 ms consulta=11 ms
+2026-11-26 14:33:29 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=41)
+2026-11-26 14:34:49 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=38)
+2026-11-26 14:35:38 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=46)
+2026-11-26 14:36:03 INFO  cobro autorizado pedido=620392 espera_conexion=3422 ms consulta=7 ms
+2026-11-26 14:36:43 WARN  cobro devuelto al cliente con 503: sin conexión disponible
+2026-11-26 14:36:56 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=30)
+2026-11-26 14:37:17 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=30)
+2026-11-26 14:38:42 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=42)
+2026-11-26 14:39:31 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=41)
+2026-11-26 14:39:38 INFO  cobro autorizado pedido=657939 espera_conexion=3948 ms consulta=11 ms
+2026-11-26 14:40:32 WARN  cobro devuelto al cliente con 503: sin conexión disponible
+2026-11-26 14:40:48 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=34)
+2026-11-26 14:41:22 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=31)
+2026-11-26 14:42:07 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=41)
+2026-11-26 14:42:18 INFO  cobro autorizado pedido=688895 espera_conexion=4489 ms consulta=14 ms
+2026-11-26 14:43:42 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=44)
+2026-11-26 14:44:02 ERROR timeout esperando conexión del pool HikariPool-1 tras 5000 ms (activas=5, inactivas=0, en_espera=37)
+2026-11-26 14:44:14 WARN  cobro devuelto al cliente con 503: sin conexión disponible

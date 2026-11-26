@@ -1,0 +1,73 @@
+Reunión semanal del equipo de la app de Café Altura — lunes 30 de noviembre de 2026
+Transcripción automática (sin editar)
+
+Lucía: Bueno, ¿ya estamos todos? Falta Valeria, ¿no?
+Martín: Dijo que llegaba tarde, estaba en otra llamada.
+Lucía: Ya, ya. Bueno, arranquemos igual. Eh, la idea hoy es cerrar lo de la versión 2.0.
+Diego: Antes de eso, ¿vieron el partido de ayer? Qué penal más mal cobrado.
+Martín: Ni me hables, me fui a dormir enojado.
+Lucía: Jaja, después hablamos de fútbol. A ver, o sea, lo primero es el bug de pagos.
+Martín: Sí, el doble cobro. Pasa cuando el usuario toca dos veces el botón de pagar y la red está lenta.
+Diego: Yo lo reproduje tres veces el jueves. Con 3G se ve clarito.
+Lucía: Eso es grave. Yo no quiero lanzar nada con eso así.
+Sofía: No, obvio, imagínate los reclamos.
+Lucía: Entonces queda así: no lanzamos la 2.0 hasta que el doble cobro esté arreglado. ¿Todos de acuerdo?
+Martín: De acuerdo.
+Diego: Sí.
+Sofía: Sí, sí.
+Lucía: Martín, ¿te encargas tú?
+Martín: Sí, yo lo tomo. Lo tengo para el viernes.
+Diego: ¿Este viernes o el otro? Porque este viernes es 4 y el otro es 11.
+Martín: Eh... el viernes, el viernes. Depende de cuánto me lleve lo de la pasarela, la verdad.
+Lucía: Bueno, ya veremos. Sigamos.
+Sofía: Perdón, una cosita: ¿alguien sabe si arreglaron la cafetera de la cocina?
+Diego: Sigue rota. Hay que bajar a la del tercer piso.
+Sofía: Qué horror.
+Lucía: Jaja. Ya. Segundo tema: el modo oscuro.
+Sofía: Mira, yo tengo los diseños a medias, pero sinceramente no llego para la 2.0 si también hago fidelización.
+Martín: Y en código tampoco es poco. Hay como cuarenta pantallas que revisar.
+Lucía: ¿Y si lo pasamos a la 2.1?
+Diego: Para mí tiene sentido. Mejor probar bien lo que sí sale.
+Lucía: Listo, decidido: el modo oscuro se va a la versión 2.1.
+Sofía: Perfecto, me saco un peso de encima.
+Valeria: Hola, hola, perdón la demora. ¿Qué me perdí?
+Lucía: Hola Vale. Que no lanzamos hasta arreglar el doble cobro y que el modo oscuro pasa a la 2.1.
+Valeria: Ah, bien, bien. Yo quería hablar de la beta.
+Lucía: Justo iba a eso. Eh, la propuesta era hacer una beta cerrada, ¿no?
+Valeria: Sí, con clientes frecuentes. Tengo una lista de unos cincuenta que vienen casi todos los días.
+Martín: ¿Cincuenta no es mucho para una beta?
+Valeria: No, porque no todos la van a usar. Si contestan veinte ya es un montón.
+Diego: Para pruebas me sirve más gente, la verdad.
+Lucía: Bueno, entonces beta cerrada con cincuenta clientes frecuentes. ¿Cuándo arrancamos?
+Valeria: Yo diría el lunes 14 de diciembre, así ya está lo del cobro.
+Lucía: Me parece. Queda: la beta cerrada arranca el lunes 14 de diciembre con cincuenta clientes frecuentes.
+Diego: Ok. Yo armo el plan de pruebas de la beta.
+Lucía: ¿Para cuándo lo tendrías?
+Diego: Eh, no sé, déjame ver cómo viene la semana, cuando pueda te aviso.
+Lucía: Ya.
+Martín: Oigan, y a los cincuenta clientes ¿quién les escribe para invitarlos?
+Valeria: Yo puedo ayudar con el texto, pero no sé si me toca a mí mandarlos o a soporte.
+Lucía: Mmm, buena pregunta. Hay que escribirles sí o sí antes del 10 de diciembre, para que tengan tiempo de instalar.
+Valeria: Sí, antes del 10. Pero lo de quién, no sé, lo vemos.
+Lucía: Lo vemos. Siguiente: fidelización.
+Sofía: Las pantallas del programa de puntos las tengo casi listas. Las termino para el miércoles 9 de diciembre.
+Lucía: Genial, Sofía.
+Martín: ¿Y cuántos puntos damos por compra? ¿Uno por boliviano?
+Valeria: Yo propondría uno cada diez bolivianos, si no se dispara.
+Diego: Pero entonces nadie llega a canjear nada.
+Valeria: Bueno, depende del catálogo de premios.
+Lucía: Esto no lo cerramos hoy. Necesito ver números con finanzas.
+Martín: Ok, queda abierto.
+Diego: Ah, y otra cosa: un cliente preguntó si iba a haber versión para iPad.
+Sofía: ¿Para iPad? ¿Quién pide en un iPad en una cafetería?
+Diego: Jaja, no sé, me lo preguntó.
+Lucía: No está en el plan. Si aparece más gente pidiéndolo lo pensamos, por ahora nada.
+Valeria: Por cierto, el viernes es el cumpleaños de Diego, ¿traemos torta?
+Diego: No, no, no hace falta.
+Martín: Obvio que sí.
+Lucía: Jaja, eso lo arreglamos por el chat. Ya, para cerrar: yo actualizo el roadmap con todo esto mañana.
+Martín: Mándalo al canal cuando esté.
+Lucía: Sí. ¿Algo más?
+Sofía: Nada más por mi lado.
+Valeria: Nada.
+Lucía: Bueno, gracias a todos. Nos vemos el lunes.

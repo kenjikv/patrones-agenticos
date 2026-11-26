@@ -1,0 +1,18 @@
+# Secretos: nunca se suben
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Salidas que generan los ejemplos
+salidas/
+*.checkpoint.json
+
+# Sistema
+.DS_Store
+.archify/

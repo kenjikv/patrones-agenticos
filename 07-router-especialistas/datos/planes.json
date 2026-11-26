@@ -1,0 +1,6 @@
+[
+  {"nombre": "Fibra 50", "velocidad_mbps": 50, "precio_mensual": 180, "incluye": "router wifi 5 en alquiler"},
+  {"nombre": "Fibra 100", "velocidad_mbps": 100, "precio_mensual": 250, "incluye": "router wifi 5 en alquiler"},
+  {"nombre": "Fibra 300", "velocidad_mbps": 300, "precio_mensual": 390, "incluye": "router wifi 6 sin costo de alquiler"},
+  {"nombre": "Fibra 600", "velocidad_mbps": 600, "precio_mensual": 520, "incluye": "router wifi 6 y repetidor sin costo de alquiler"}
+]

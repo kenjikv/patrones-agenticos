@@ -1,0 +1,39 @@
+[
+  {
+    "fecha": "2026-11-25 16:30", "servicio": "base-datos", "version": "parámetros", "autor": "equipo-dba",
+    "resumen": "Ajuste de memoria para consultas con ordenamiento.",
+    "cambios_config": ["work_mem: 4MB -> 16MB"], "estado": "exitoso"
+  },
+  {
+    "fecha": "2026-11-25 22:10", "servicio": "web", "version": "v5.2.0", "autor": "equipo-front",
+    "resumen": "Banner de Black Friday y nuevas imágenes de portada.",
+    "cambios_config": [], "estado": "exitoso"
+  },
+  {
+    "fecha": "2026-11-26 09:30", "servicio": "inventario-api", "version": "v1.12.0", "autor": "equipo-catalogo",
+    "resumen": "Optimiza la tarea sincronizar-catalogo (lotes más grandes).",
+    "cambios_config": ["SYNC_TAMANO_LOTE: 1000 -> 1500"], "estado": "exitoso"
+  },
+  {
+    "fecha": "2026-11-26 11:05", "servicio": "web", "version": "v5.2.1", "autor": "equipo-front",
+    "resumen": "Retira las páginas de campañas de 2025.",
+    "cambios_config": ["REDIRECCIONES_CAMPANAS_2025: activado -> desactivado"], "estado": "exitoso"
+  },
+  {
+    "fecha": "2026-11-26 13:50", "servicio": "carrito-api", "version": "v3.4.0", "autor": "equipo-checkout",
+    "resumen": "Textos nuevos en el resumen del carrito y ajuste de la llamada a pagos-api.",
+    "cambios_config": ["pagos.timeout_ms: 8000 -> 5000", "pagos.reintentos: 0 -> 1"], "estado": "exitoso"
+  },
+  {
+    "fecha": "2026-11-26 14:20", "servicio": "pagos-api", "version": "v2.8.1", "autor": "equipo-pagos",
+    "resumen": "Actualiza el SDK de PayAndes a 4.2.0 y unifica la configuración en application-prod.yaml.",
+    "cambios_config": [
+      "pagos.proveedor.reintentos: 2 -> 3",
+      "pagos.proveedor.timeout_ms: 3000 -> 4000",
+      "variables de entorno pasan a leerse desde el YAML: DB_URL, DB_USUARIO, DB_CLAVE, DB_POOL_SIZE (renombrada DB_POOL_MAX), PAYANDES_LLAVE",
+      "spring.datasource.hikari: bloque nuevo, toma sus valores de las variables anteriores",
+      "logging.formato: texto -> json"
+    ],
+    "estado": "exitoso (healthcheck OK)"
+  }
+]
